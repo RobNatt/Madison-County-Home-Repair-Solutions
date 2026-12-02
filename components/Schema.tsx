@@ -1,0 +1,41 @@
+import { site } from "@/lib/site";
+
+/**
+ * LocalBusiness (HomeAndConstructionBusiness) JSON-LD, rendered on every page from the root layout.
+ * Deliberately has no aggregateRating, review, priceRange or opening hours: none are confirmed yet.
+ * PLACEHOLDER values (phone, email, url, towns) flow in from lib/site.ts.
+ */
+export function Schema() {
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "@id": `${site.url}/#business`,
+    name: site.name,
+    url: site.url,
+    telephone: site.phone.e164,
+    email: site.email.value,
+    slogan: site.tagline,
+    founder: { "@type": "Person", name: site.owner },
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: site.address.locality,
+      addressRegion: site.address.region,
+      postalCode: site.address.postalCode,
+      addressCountry: site.address.country,
+    },
+    areaServed: site.towns.value.map((town) => ({
+      "@type": "City",
+      name: `${town}, MT`,
+    })),
+    knowsAbout: ["Home repair", "Remodeling", "Carpentry", "Cabinetry", "Painting", "Drywall repair", "Flooring", "Tile"],
+    ...(site.logo.src ? { logo: `${site.url}${site.logo.src}` } : {}),
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      // eslint-disable-next-line react/no-danger
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\u003c") }}
+    />
+  );
+}

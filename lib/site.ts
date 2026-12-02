@@ -1,0 +1,123 @@
+/**
+ * Single source of truth for business details.
+ *
+ * Anything marked `placeholder: true` (or listed in PLACEHOLDERS below) has NOT
+ * been confirmed by Rusty. It renders with a dashed "placeholder" style on the
+ * site, and the preview banner stays up until the list is empty.
+ */
+
+export type Placeholder<T> = { value: T; placeholder: boolean };
+
+export const site = {
+  name: "Madison County Home Repair Solutions",
+  shortName: "Madison County Home Repair",
+  owner: "Rusty Wiseman",
+  tagline: "Reliable. Dependable. Quick response.",
+
+  /** PLACEHOLDER: set NEXT_PUBLIC_SITE_URL once the domain is bought. */
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.example.com",
+
+  /** PLACEHOLDER: replace both values with Rusty's real number. */
+  phone: {
+    display: "(406) XXX-XXXX",
+    e164: "+14060000000",
+    placeholder: true,
+  },
+
+  /** PLACEHOLDER */
+  email: { value: "rusty@example.com", placeholder: true },
+
+  /** PLACEHOLDER: Montana contractor registration / license number. */
+  license: { value: "MT License #XXXXXX", placeholder: true },
+
+  address: {
+    locality: "Ennis",
+    region: "MT",
+    postalCode: "59729",
+    country: "US",
+  },
+
+  /**
+   * PLACEHOLDER: towns roughly 40–50 miles from Ennis. Rusty must confirm
+   * which ones he actually travels to before this goes live.
+   */
+  towns: {
+    value: [
+      "Ennis",
+      "Cameron",
+      "McAllister",
+      "Jeffers",
+      "Virginia City",
+      "Nevada City",
+      "Alder",
+      "Laurin",
+      "Sheridan",
+      "Twin Bridges",
+      "Harrison",
+      "Pony",
+      "Norris",
+    ],
+    placeholder: true,
+  },
+
+  /** Default text pre-filled when someone taps "Text Rusty". */
+  smsBody: "Hi Rusty, I have a job I'd like help with: ",
+
+  /**
+   * Analytics only loads after a visitor accepts the consent banner.
+   * Set NEXT_PUBLIC_GA_ID (e.g. G-XXXXXXX) to enable; with no ID, no banner and no analytics.
+   */
+  analytics: {
+    gaId: process.env.NEXT_PUBLIC_GA_ID || null,
+  },
+
+  features: {
+    /**
+     * Turn the Rentals & Second Homes page off if Rusty doesn't want that work.
+     * When false: the page 404s, and it drops out of the nav, footer, home page and sitemap.
+     */
+    rentals: true,
+  },
+
+  /** PLACEHOLDER: drop the real logo into /public and set the path here. */
+  logo: { src: null as string | null, placeholder: true },
+
+  /**
+   * Small accent marks from the business card (see design-system.md §5).
+   * Leave null until clean SVGs are traced from the card; nothing renders until then.
+   */
+  marks: {
+    elk: null as string | null, // e.g. "/marks/elk.svg"
+    trout: null as string | null, // e.g. "/marks/trout.svg"
+  },
+} as const;
+
+/** Everything that still needs Rusty's sign-off. Shown in the preview banner. */
+export const PLACEHOLDERS = [
+  site.phone.placeholder && "phone number",
+  site.email.placeholder && "email",
+  site.license.placeholder && "license number",
+  site.towns.placeholder && "service-area towns",
+  site.logo.placeholder && "logo",
+  "job photos",
+  "hero image (AI-generated stand-in)",
+  "About page bio",
+  "list of services",
+].filter(Boolean) as string[];
+
+export const telHref = `tel:${site.phone.e164}`;
+export const smsHref = (body: string = site.smsBody) =>
+  `sms:${site.phone.e164}?&body=${encodeURIComponent(body)}`;
+
+/** `short` is used in the desktop header, where space is tight. */
+export type NavItem = { href: string; label: string; short?: string };
+
+export const nav: NavItem[] = [
+  { href: "/", label: "Home" },
+  { href: "/repairs", label: "Repairs" },
+  { href: "/remodels-carpentry", label: "Remodels & Carpentry" },
+  ...(site.features.rentals
+    ? [{ href: "/rentals-second-homes", label: "Rentals & Second Homes", short: "Second Homes" }]
+    : []),
+  { href: "/about", label: "About" },
+];

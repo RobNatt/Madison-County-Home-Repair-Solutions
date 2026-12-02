@@ -1,0 +1,170 @@
+@import "tailwindcss";
+
+/* Tokens from design-system.md §2–4 */
+@theme {
+  --color-navy: #1b2b44;
+  --color-navy-deep: #121d2f;
+  --color-navy-600: #2e4366;
+  --color-gold: #c9a227;
+  --color-gold-hover: #b48f1e;
+  --color-gold-light: #e6cb72;
+  --color-gold-deep: #76590c;
+  --color-paper: #eeebe5;
+  --color-card: #f8f6f2;
+  --color-line: #d6d1c7;
+  --color-border: #857f74;
+  --color-ink: #1a1d22;
+  --color-graphite: #4a4d52;
+  --color-cedar: #9e3b26;
+  --color-moss: #3f6b3a;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+
+  --ease-pencil: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Font stacks reference next/font variables set on <html>, so resolve them inline */
+@theme inline {
+  --font-display: var(--font-bitter), "Roboto Slab", Rockwell, Georgia, serif;
+  --font-body: var(--font-source-sans), "Source Sans Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-source-sans), "Source Sans Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-bitter), "Roboto Slab", Rockwell, Georgia, serif;
+    color: var(--color-navy);
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-navy);
+    outline-offset: 2px;
+  }
+  .on-navy :focus-visible {
+    outline-color: var(--color-gold-light);
+  }
+  /* Fixed header is 56–88px. html scroll-padding clears it; this extra margin keeps the
+     field's label (above the field) in view too when the phone keyboard scrolls to it. */
+  input,
+  select,
+  textarea,
+  fieldset {
+    scroll-margin-top: 2.75rem;
+  }
+  ::selection {
+    background: var(--color-gold-light);
+    color: var(--color-navy-deep);
+  }
+}
+
+/* Fluid type scale (design-system.md §3) */
+@utility text-display {
+  font-size: clamp(2.25rem, 6vw, 3.75rem);
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+@utility text-h1 {
+  font-size: clamp(1.875rem, 4.5vw, 2.75rem);
+  line-height: 1.1;
+  font-weight: 800;
+}
+@utility text-h2 {
+  font-size: clamp(1.5rem, 3.5vw, 2.125rem);
+  line-height: 1.15;
+  font-weight: 700;
+}
+@utility text-phone {
+  font-family: var(--font-bitter), "Roboto Slab", Rockwell, Georgia, serif;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  line-height: 1;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+@utility text-label {
+  font-size: 0.875rem;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Placeholder marker: anything Rusty hasn't confirmed yet */
+@utility placeholder-mark {
+  text-decoration: underline dashed var(--color-cedar) 2px;
+  text-underline-offset: 4px;
+}
+
+/* ---------- Motion (design-system.md §7) ---------- */
+
+/* 7.3 Section-header reveal: a pencil-stroke wipe left→right, then the gold rule draws.
+   Hidden only when JS has flagged the page as ready; a 2.5s fallback reveals everything. */
+.reveal-ready [data-reveal]:not(.is-in) .reveal-heading {
+  clip-path: inset(0 100% 0 0);
+}
+.reveal-ready [data-reveal]:not(.is-in) .reveal-rule {
+  transform: scaleX(0);
+}
+[data-reveal] .reveal-heading {
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 420ms var(--ease-pencil);
+}
+[data-reveal] .reveal-rule {
+  transform-origin: left center;
+  transition: transform 320ms var(--ease-pencil) 120ms;
+}
+.reveal-fallback [data-reveal] .reveal-heading {
+  clip-path: inset(0 0 0 0) !important;
+}
+.reveal-fallback [data-reveal] .reveal-rule {
+  transform: none !important;
+}
+
+/* 7.2 Recent-work strip */
+.work-strip {
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+  overscroll-behavior-x: contain;
+}
+.work-strip > * {
+  scroll-snap-align: start;
+}
+@media (hover: none) {
+  .work-strip {
+    scrollbar-width: none;
+  }
+  .work-strip::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal-ready [data-reveal]:not(.is-in) .reveal-heading {
+    clip-path: none;
+  }
+  .reveal-ready [data-reveal]:not(.is-in) .reveal-rule {
+    transform: none;
+  }
+}
