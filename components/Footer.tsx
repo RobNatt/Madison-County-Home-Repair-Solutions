@@ -6,6 +6,7 @@ import { PrivacyChoicesLink } from "./ConsentBanner";
 const footerExtra = [
   { href: "/service-area", label: "Towns served" },
   { href: "/faq", label: "Questions" },
+  { href: "/guides", label: "Guides" },
   { href: "/request-a-job", label: "Request a job" },
 ];
 
