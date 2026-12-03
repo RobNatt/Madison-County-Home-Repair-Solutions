@@ -79,7 +79,17 @@ export const recentWork: (PhotoSlotData & { caption: string; detail: string })[]
  * Swap for a real photo of Rusty's truck on a valley job when there is one.
  */
 export const heroImage = {
-  src: "/photos/hero-truck-cabin.jpg",
-  alt: "A pickup with a ladder rack parked beside a log cabin, with the Madison Range in the distance",
-  generated: true,
+  src: "/photos/madison-valley-truck.jpg",
+  alt: "Rusty's pickup at sunrise, with the Madison Range across the valley outside Ennis",
+  generated: false,
 };
+
+/**
+ * Rusty's own Madison Valley photos (sent Dec 3). Used in empty photo slots until real job
+ * photos arrive, so live pages never show a dashed "photo goes here" box.
+ */
+export const valleyPhotos = [
+  { src: "/photos/madison-valley-truck.jpg", alt: "Sunrise over the Madison Range from the hills above Ennis" },
+  { src: "/photos/madison-range-sunrise.jpg", alt: "Sunrise behind the Madison Range, looking across the valley near Ennis" },
+  { src: "/photos/madison-valley-deer.jpg", alt: "Mule deer grazing above the Madison Valley, with the Madison Range behind" },
+];

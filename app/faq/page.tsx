@@ -38,7 +38,7 @@ const faqs: Faq[] = [
   },
   {
     q: "Are you licensed and insured?",
-    a: "Yes, licensed and insured in Montana. Ask Rusty for his registration number when you text.",
+    a: "Yes, licensed and insured in Montana. Ask Rusty for his registration number and proof of insurance when you text; any good contractor will show you both.",
   },
   {
     q: "Do you do plumbing, electrical or roofing?",

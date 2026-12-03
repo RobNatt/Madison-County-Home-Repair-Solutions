@@ -80,7 +80,7 @@ export const subPages: SubPage[] = [
       "New flooring, or repairs to what's there",
       "Trim, casing and paint to finish the room",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Planning around the drive to Bozeman",
     local: [
       "Cabinets, counters and tile for a Madison Valley kitchen usually come out of Bozeman or get shipped in. Ordering early, and measuring once more before anything is ordered, saves a second trip over the hill.",
@@ -131,7 +131,7 @@ export const subPages: SubPage[] = [
       "Drywall repair where water got in",
       "Trim, doors and paint to finish",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Bathrooms in cabins and older homes",
     local: [
       "A lot of valley bathrooms were added on later or sit in old cabins, so floors slope and walls lean. Tile only lasts on a floor that's flat and stiff, which is why that part gets checked first.",
@@ -182,7 +182,7 @@ export const subPages: SubPage[] = [
       "Wainscoting and wall paneling",
       "Matching old trim when a piece is missing",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Why trim gaps open up here",
     local: [
       "Montana's dry winters pull moisture out of wood, so trim shrinks and joints open up, then close again in summer. Good joinery and the right fasteners keep that movement from showing.",
@@ -229,7 +229,7 @@ export const subPages: SubPage[] = [
       "Framing for small additions and wall changes",
       "Repairs to existing built-ins",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Built for how people live here",
     local: [
       "Valley homes see a lot of boots, waders, skis and dogs. A good mudroom bench with somewhere to dry gear does more for a house than most bigger projects.",
@@ -276,7 +276,7 @@ export const subPages: SubPage[] = [
       "Water-stain cover-up after a leak is fixed",
       "Rental turnovers between seasons",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Painting around the seasons",
     local: [
       "Indoor painting works year-round, which makes it a good winter job when outside work stops. Cold, closed-up cabins need heat for a while before paint goes on, so plan for that if the place has been empty.",
@@ -323,7 +323,7 @@ export const subPages: SubPage[] = [
       "Matching existing wall texture",
       "Paint to finish, so the repair disappears",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Why walls crack here",
     local: [
       "Big swings between dry winters and summer, plus houses that are still settling, open cracks at corners and over doors. A crack that comes back in the same place after patching may need more than mud and tape, and Rusty will tell you if he thinks so.",
@@ -370,7 +370,7 @@ export const subPages: SubPage[] = [
       "Help getting a place ready to rent or sell",
       "Small upgrades while the house is empty",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Long winters, empty houses",
     local: [
       "Valley homes that sit empty through winter tend to show the same things in spring: doors that won't latch, trim that has moved, small leaks found late. Catching them in one visit is cheaper than three.",
@@ -421,7 +421,7 @@ export const subPages: SubPage[] = [
       "Pre-season punch lists",
       "Photos for the owner or manager when it's done",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Built around the fishing season",
     local: [
       "Valley rentals are busiest when the Madison River is fishing well and in the summer months, which leaves little room between bookings. Off-season is the time for the bigger list.",
@@ -469,7 +469,7 @@ export const subPages: SubPage[] = [
       "Built-in storage and shelving",
       "Paint to finish",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Before a basement gets finished",
     local: [
       "Basements in the valley can stay cool and damp, and some take water in a big spring melt. Finishing over a damp wall traps the problem, so moisture gets checked before any framing goes up.",
@@ -516,7 +516,7 @@ export const subPages: SubPage[] = [
       "Cabinets built to fit an odd space",
       "Moving or adding a cabinet in an existing run",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Cabinets in houses that move",
     local: [
       "Older valley homes and cabins often have floors and walls that aren't level, so a cabinet run gets shimmed and scribed to look straight even when the room isn't.",
@@ -563,7 +563,7 @@ export const subPages: SubPage[] = [
       "Baseboard and trim after a new floor",
       "Subfloor repair where it's needed",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Floors that see boots and snow",
     local: [
       "Entries and mudrooms in the valley take snow, mud and grit most of the year, so the floor there needs to handle water better than a bedroom floor does.",
@@ -610,7 +610,7 @@ export const subPages: SubPage[] = [
       "Floor tile in baths, entries and kitchens",
       "Finding out why tile keeps cracking",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Why tile cracks in the valley",
     local: [
       "Tile cracks when the floor under it flexes or moves. Older homes and cabins with springy floors crack tile over and over until the floor is stiffened.",
@@ -657,7 +657,7 @@ export const subPages: SubPage[] = [
       "New interior and exterior doors hung",
       "Weatherstrip and thresholds on drafty doors",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Seasonal doors",
     local: [
       "Many valley doors stick in spring and fit fine by fall. Wood swells with moisture and shrinks in dry cold, and houses settle with frost. Adjusting a door is often better than planing it, because a planed door can gap in winter.",
@@ -704,7 +704,7 @@ export const subPages: SubPage[] = [
       "Trim and baseboard that's come loose",
       "Hanging shelves, mirrors and curtain rods",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Worth saving up",
     local: [
       "Out here a trip to the job is part of every visit, so one list done in a morning is better value than five separate calls. Keep a note on the fridge and text it when it's long enough.",
@@ -751,7 +751,7 @@ export const subPages: SubPage[] = [
       "Access arranged through you, not the owner",
       "Invoices to you or the owner, set up once",
     ],
-    confirm: true,
+    confirm: false,
     localTitle: "Why one local carpenter helps",
     local: [
       "Managing homes for out-of-town owners means a lot of small repairs at short notice. One carpenter who already knows the properties saves you explaining access and quirks every time.",
@@ -775,6 +775,250 @@ export const subPages: SubPage[] = [
     ],
     ctaTitle: "Managing homes in the valley?",
     ctaText: "Text Rusty how many properties you look after and how you'd like to send jobs.",
+  },
+  // ---- Phase 3 (3 Dec 2026): unlocked by Rusty's answers ----
+  {
+    hub: "repairs",
+    slug: "exterior-painting-staining",
+    name: "Exterior painting & staining",
+    card: "Siding, trim, decks and doors, painted or stained before the weather gets to the wood.",
+    metaTitle: "Exterior Painting & Staining in Ennis, MT",
+    metaDescription:
+      "Exterior painting and staining in Ennis and the Madison Valley: siding, trim, doors, decks and railings, with the rotten boards replaced first. Text Rusty photos.",
+    eyebrow: "Exterior painting & staining · Ennis, MT",
+    h1: "Paint and stain that stands up to valley sun and snow.",
+    intro:
+      "High-country sun bleaches the south side of a house fast, and snow sits against the bottom boards half the year. Send Rusty photos of the worst walls and he'll tell you what needs paint, what needs stain, and what needs replacing first.",
+    listTitle: "What an exterior job can include",
+    listIntro: "Carpentry first, then the finish. Paint over rot just hides it for a season.",
+    items: [
+      "Scraping and prep on siding and trim",
+      "Painting siding, fascia, trim and doors",
+      "Staining wood siding, decks and railings",
+      "Replacing rotten trim and siding boards before the finish goes on",
+      "Caulking gaps around windows and doors",
+      "Touch-ups on the side that takes the weather",
+    ],
+    confirm: false,
+    localTitle: "Timing the work around a short season",
+    local: [
+      "Paint and stain need dry wood and mild nights to cure, so in the Madison Valley the window runs roughly late spring to early fall. Asking in winter or early spring is the easiest way to get on the list.",
+      "The south and west walls usually fail first. If the budget only covers part of the house this year, those are the walls to do.",
+    ],
+    faqs: [
+      {
+        q: "Paint or stain?",
+        a: "It depends on the wood and what's on it now. A surface that's been painted generally stays painted. Rusty will say which suits your siding when he sees it.",
+      },
+      {
+        q: "Can you fix the rotten boards at the same time?",
+        a: "Yes. Replacing bad trim and siding before the finish goes on is part of the job, not a separate trade.",
+      },
+    ],
+    photo: photo("Slot 17", "Exterior page: painted or stained house", "A house or cabin Rusty painted or stained, shot from the yard in daylight. Landscape.", "exterior-1.jpg"),
+    related: [
+      ["/repairs/decks", "Deck repair & building"],
+      ["/rentals-second-homes/log-homes", "Log home & cabin repair"],
+      ["/repairs/interior-painting", "Interior painting"],
+    ],
+    ctaTitle: "Siding looking tired?",
+    ctaText: "Text Rusty a photo of the worst wall and roughly how big the house is.",
+  },
+  {
+    hub: "repairs",
+    slug: "decks",
+    name: "Deck repair & building",
+    card: "Loose boards, wobbly railings, tired stain, or a new deck built from the ground up.",
+    metaTitle: "Deck Repair & Deck Building in Ennis, MT",
+    metaDescription:
+      "Deck repair and deck building in Ennis and the Madison Valley: boards, stairs, railings, staining and new decks. Text Rusty Wiseman photos of your deck.",
+    eyebrow: "Deck repair & building · Ennis, MT",
+    h1: "Decks that are safe to stand on and good to look at.",
+    intro:
+      "A deck takes more weather than any other part of the house. Text Rusty photos of what's loose, soft or splitting, or a sketch of the deck you'd like built.",
+    listTitle: "What deck work can include",
+    listIntro: "Repairs, refinishing, or a new build.",
+    items: [
+      "Replacing cracked, cupped or soft deck boards",
+      "Tightening or rebuilding railings",
+      "Repairing or rebuilding deck stairs",
+      "Checking the framing under the boards",
+      "Cleaning and staining",
+      "Building a new deck or extending an old one",
+    ],
+    confirm: false,
+    localTitle: "Getting a deck done before the snow",
+    local: [
+      "Valley decks spend months under snow and the rest of the year in strong sun, so boards cup and fasteners work loose. Late summer and early fall are the busy months for deck work, so it pays to ask in spring.",
+      "A new or bigger deck may need a building permit, depending on its size and height and where the property sits. Check with the county before work starts; Rusty can tell you what he'll need from you.",
+    ],
+    faqs: [
+      {
+        q: "Can you fix just the bad boards?",
+        a: "Usually, yes, as long as the framing under them is sound. That gets checked when the boards come up.",
+      },
+      {
+        q: "Do you build new decks?",
+        a: "Yes. Send a photo of where it would go and the rough size you have in mind.",
+      },
+      {
+        q: "When should I stain my deck?",
+        a: "On dry wood in mild weather, which in the Madison Valley means late spring through early fall.",
+      },
+    ],
+    photo: photo("Slot 22", "Decks page: a finished deck", "A deck Rusty built or repaired, shot from the yard. Landscape.", "deck-1.jpg"),
+    related: [
+      ["/repairs/exterior-painting-staining", "Exterior painting & staining"],
+      ["/repairs/punch-lists", "Punch lists & small jobs"],
+      ["/rentals-second-homes/cabin-open-close", "Cabin opening & winterizing"],
+    ],
+    ctaTitle: "Deck need some work?",
+    ctaText: "Text Rusty a few photos, close up and from the yard.",
+  },
+  {
+    hub: "repairs",
+    slug: "water-damage",
+    name: "After a leak: drywall, floors, trim",
+    card: "Putting the walls, floors and trim back once the leak itself is fixed.",
+    metaTitle: "Water Damage Repair in Ennis, MT: Drywall, Floors, Trim",
+    metaDescription:
+      "After a leak in Ennis or the Madison Valley: drywall, flooring, trim and paint put back once the plumber or roofer has fixed the source. Text Rusty photos.",
+    eyebrow: "After a leak · Ennis, MT",
+    h1: "The leak's fixed. Now the room needs putting back.",
+    intro:
+      "A burst pipe, a roof leak or an ice dam leaves stained ceilings, soft drywall and floors that lift. Once the source is fixed, text Rusty photos and he'll put the room back together.",
+    listTitle: "What Rusty repairs after a leak",
+    listIntro: "The finish work, once the water has stopped and things have dried.",
+    items: [
+      "Cutting out and replacing wet or stained drywall",
+      "Ceiling patches after a roof or pipe leak",
+      "Replacing damaged flooring and subfloor sections",
+      "Trim, baseboard and door casing",
+      "Paint to match the rest of the room",
+      "Cabinet repairs under a leaking sink",
+    ],
+    confirm: false,
+    localTitle: "Leaks in houses that sit empty",
+    local: [
+      "In a second home, a leak can run for days before anyone notices. If you find one, shut the water off, call a plumber or roofer for the source, and take photos before anything gets thrown out. Your insurer may want them.",
+      "Rusty isn't a licensed plumber or roofer. He fixes what the water damaged, after the trade that fixes the source has been.",
+    ],
+    faqs: [
+      {
+        q: "Do you fix the leak itself?",
+        a: "No. Plumbing and roofing are licensed trades. Rusty repairs the drywall, floors, trim and paint once the source has been fixed.",
+      },
+      {
+        q: "How soon can the repairs start?",
+        a: "Once the area is dry. Closing up wet framing or subfloor traps moisture, so drying comes first.",
+      },
+      {
+        q: "Will you work with my insurance?",
+        a: "Ask Rusty when you text. Photos of the damage before and after help with any claim.",
+      },
+    ],
+    photo: photo("Slot 24", "Leak page: repaired ceiling or wall", "A ceiling or wall Rusty repaired after a leak, before and after if possible. Landscape.", "leak-repair-1.jpg"),
+    related: [
+      ["/repairs/drywall", "Drywall repair"],
+      ["/repairs/flooring", "Flooring installation & repair"],
+      ["/rentals-second-homes/second-home-maintenance", "Second-home maintenance"],
+    ],
+    ctaTitle: "Had a leak?",
+    ctaText: "Text Rusty photos of the damage and whether the source has been fixed.",
+  },
+  {
+    hub: "rentals-second-homes",
+    slug: "cabin-open-close",
+    name: "Cabin opening & winterizing",
+    card: "Getting a cabin ready for the season, and closing it up properly when you leave.",
+    metaTitle: "Cabin Opening & Winterizing in the Madison Valley, MT",
+    metaDescription:
+      "Seasonal cabin opening and closing in Ennis and the Madison Valley: doors, windows, weatherstrip, decks and a walk-through with photos. Text Rusty Wiseman.",
+    eyebrow: "Cabin opening & winterizing · Madison Valley",
+    h1: "Open it up in spring. Close it up right in fall.",
+    intro:
+      "A cabin that sits empty all winter needs a good close-up in fall and a careful look in spring. Rusty can do the walk-through, fix what he finds, and send you photos wherever you are.",
+    listTitle: "What a seasonal visit can include",
+    listIntro: "Agree the list once, and it's the same checklist each season.",
+    items: [
+      "A walk-through of the whole place, with photos",
+      "Doors and windows latched, sealed and weatherstripped",
+      "Gaps closed where mice get in",
+      "Deck, steps and railings checked",
+      "Small repairs fixed on the spot",
+      "A list of anything that needs a plumber, roofer or propane supplier",
+    ],
+    confirm: false,
+    localTitle: "Who does what",
+    local: [
+      "Draining water lines and adding antifreeze is plumbing, and the propane and furnace belong to your fuel supplier. Rusty handles the carpentry and the walk-through, and tells you plainly what to book with the other trades.",
+      "Our winterizing checklist covers the whole job, including the parts that belong to other trades.",
+    ],
+    faqs: [
+      {
+        q: "Do I need to be there?",
+        a: "No. Agree how Rusty gets in, and he'll send photos of what he found and what he fixed.",
+      },
+      {
+        q: "Can you drain the water lines?",
+        a: "Plumbing is a licensed trade, so ask a plumber to set that up. Rusty will say plainly when something belongs to them.",
+      },
+    ],
+    photo: photo("Slot 27", "Cabin page: a closed-up cabin", "A cabin Rusty looks after, in fall or with snow. Landscape.", "cabin-season-1.jpg"),
+    related: [
+      ["/guides/winterize-montana-cabin", "Winterizing a Montana cabin: checklist"],
+      ["/rentals-second-homes/second-home-maintenance", "Second-home maintenance"],
+      ["/rentals-second-homes/log-homes", "Log home & cabin repair"],
+    ],
+    ctaTitle: "Leaving the cabin for winter?",
+    ctaText: "Text Rusty the address and when you're leaving.",
+  },
+  {
+    hub: "rentals-second-homes",
+    slug: "log-homes",
+    name: "Log home & cabin repair",
+    card: "Chinking, staining and the carpentry that keeps log homes tight.",
+    metaTitle: "Log Home Repair, Chinking & Staining in Ennis, MT",
+    metaDescription:
+      "Log home and cabin repair in Ennis and the Madison Valley: chinking, staining, sealing gaps, doors and windows that stick as logs settle. Text Rusty photos.",
+    eyebrow: "Log home & cabin repair · Ennis, MT",
+    h1: "Log homes need a different kind of care.",
+    intro:
+      "Logs dry, shrink and settle for years, and the sun works on them every day. Text Rusty photos of the walls, the chinking and any doors or windows that have started to bind.",
+    listTitle: "What log home work can include",
+    listIntro: "Keeping the logs sealed and the openings working.",
+    items: [
+      "Chinking and caulking between logs",
+      "Cleaning and staining log walls",
+      "Sealing checks and gaps that let in drafts or water",
+      "Doors and windows that stick as the logs settle",
+      "Replacing rotten trim and sill boards",
+      "Porch and deck repairs on the cabin",
+    ],
+    confirm: false,
+    localTitle: "Why valley log homes need looking after",
+    local: [
+      "Strong sun at altitude breaks down stain on the south and west walls first, and bare logs then take on water. Restaining before the wood goes gray is cheaper than repairing it after.",
+      "As logs settle, the frames around doors and windows can bind. That's carpentry Rusty handles, so the openings work again without fighting the logs.",
+    ],
+    faqs: [
+      {
+        q: "How often should a log home be restained?",
+        a: "It varies with the stain, the exposure and the weather. The sunny walls usually need it first. Rusty can look and tell you which walls are due.",
+      },
+      {
+        q: "My door sticks more every year. Why?",
+        a: "Logs keep settling, and the frame gets squeezed. Adjusting or reframing the opening is a common log home repair.",
+      },
+    ],
+    photo: photo("Slot 28", "Log home page: restained or rechinked cabin", "A log home Rusty stained or rechinked, close-up of the logs and a wide shot. Landscape.", "log-home-1.jpg"),
+    related: [
+      ["/repairs/exterior-painting-staining", "Exterior painting & staining"],
+      ["/repairs/doors", "Door repair"],
+      ["/rentals-second-homes/cabin-open-close", "Cabin opening & winterizing"],
+    ],
+    ctaTitle: "Got a log home that needs attention?",
+    ctaText: "Text Rusty photos of the sunniest wall and any door that sticks.",
   },
 ];
 

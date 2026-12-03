@@ -5,7 +5,6 @@ import { ContactPair } from "@/components/ContactButtons";
 import { CtaBand } from "@/components/CtaBand";
 import { ArrowIcon } from "@/components/Icons";
 import { JobForm } from "@/components/JobForm";
-import { Ph, PhTag } from "@/components/Placeholder";
 import { SectionHeader } from "@/components/SectionHeader";
 import { WorkStrip } from "@/components/WorkStrip";
 import { heroImage, recentWork } from "@/lib/photos";
@@ -34,14 +33,13 @@ export default function HomePage() {
             <h1 className="text-display max-w-[16ch]">The Madison Valley handyman who actually shows up.</h1>
             <p className="mt-5 max-w-[52ch] text-xl leading-relaxed text-graphite">
               Repairs, remodels and carpentry for homes in Ennis and the towns around it:{" "}
-              <Ph note="Placeholder town list: confirm with Rusty">{nearbyTowns.join(", ")}</Ph> and the rest of the
-              valley.
+              {nearbyTowns.join(", ")} and the rest of the valley.
             </p>
             <ContactPair className="mt-8" />
             <p className="font-display mt-8 text-xl font-bold text-navy">{site.tagline}</p>
             <p className="mt-2 text-base text-graphite">
               Licensed &amp; insured in Montana · Run by {site.owner}, a natural carpenter
-              {!site.license.placeholder && <> · {site.license.value}</>}
+              {site.license.value ? ` · ${site.license.value}` : ""}
             </p>
           </div>
           {/* DOM order = phone order: copy, form, then photo. Desktop puts the form in the right column. */}
@@ -71,9 +69,6 @@ export default function HomePage() {
               intro={
                 <>
                   <p>Big jobs and small ones. If it&apos;s not on the list, ask anyway.</p>
-                  <p className="mt-4">
-                    <PhTag>List to confirm with Rusty</PhTag>
-                  </p>
                 </>
               }
             />
@@ -166,10 +161,9 @@ export default function HomePage() {
             <SectionHeader
               eyebrow="Recent work"
               title="Jobs around the valley."
-              intro={<PhTag>Empty photo slots: add Rusty&apos;s real jobs only</PhTag>}
             />
           </div>
-          <WorkStrip items={recentWork} />
+          <WorkStrip items={recentWork.filter((j) => j.src)} />
         </div>
       </section>
         </>
@@ -180,7 +174,7 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-[1180px] gap-10 px-4 sm:px-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
           <SectionHeader
             eyebrow="Where Rusty works"
-            title="Ennis, and about 40 to 50 miles around it."
+            title="Ennis, the county, and over to Big Sky."
             intro={
               <>
                 <p>
@@ -191,7 +185,10 @@ export default function HomePage() {
                   </a>
                 </p>
                 <p className="mt-4">
-                  <PhTag>Town list to confirm with Rusty</PhTag>
+                  For new work Rusty also drives to {site.driveTo.join(" and ")}.{" "}
+                  <Link href="/service-area" className="font-semibold text-navy underline">
+                    See every town
+                  </Link>
                 </p>
               </>
             }

@@ -188,7 +188,7 @@ function HeaderAction({
   );
 }
 
-/** PLACEHOLDER logo slot. Set site.logo.src once the real logo is in /public. */
+/** Logo mark (public/logo-mark.svg). Falls back to a labeled slot if site.logo.src is cleared. */
 function LogoSlot({ dark }: { dark: boolean }) {
   if (site.logo.src) {
     return <Image src={site.logo.src} alt="" width={44} height={44} className="size-11 shrink-0" priority />;

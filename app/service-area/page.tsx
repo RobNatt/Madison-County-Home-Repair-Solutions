@@ -2,28 +2,28 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaBand } from "@/components/CtaBand";
 import { PageHero } from "@/components/PageHero";
-import { PhTag } from "@/components/Placeholder";
 import { SectionHeader } from "@/components/SectionHeader";
 import { site } from "@/lib/site";
+import { townHref } from "@/lib/towns";
 
 // Target: "handyman Madison County MT"
 export const metadata: Metadata = {
   title: "Service Area: Ennis & Madison County, MT",
   description:
-    "Towns Rusty Wiseman works in around Ennis, MT: the Madison Valley, Virginia City, the Ruby Valley and the north end of Madison County.",
+    "Towns Rusty Wiseman works in from Ennis, MT: the Madison Valley, Virginia City, the Ruby Valley, the north end of Madison County and Big Sky.",
   alternates: { canonical: "/service-area" },
 };
 
 /**
  * Towns grouped by area. A town only shows if it's still in site.towns, so striking a
- * town from lib/site.ts removes it here too. Town pages (Phase 2+) get added only for
- * towns where Rusty has done real jobs.
+ * town from lib/site.ts removes it here too. Towns with a page (lib/towns.ts) link to it.
  */
 const areas: { name: string; note: string; towns: string[] }[] = [
   { name: "Madison Valley", note: "Home base. Ennis and the valley along the river.", towns: ["Ennis", "Cameron", "McAllister", "Jeffers"] },
   { name: "Alder Gulch", note: "Over the pass to the old mining towns.", towns: ["Virginia City", "Nevada City"] },
   { name: "Ruby Valley", note: "West of the Tobacco Roots.", towns: ["Alder", "Laurin", "Sheridan", "Twin Bridges"] },
   { name: "North end of the county", note: "Toward the Jefferson River.", towns: ["Harrison", "Pony", "Norris"] },
+  { name: "Big Sky", note: "Over the Madison Range, including the Yellowstone Club.", towns: ["Big Sky"] },
 ];
 
 export default function ServiceAreaPage() {
@@ -36,29 +36,36 @@ export default function ServiceAreaPage() {
     <>
       <PageHero eyebrow="Service area · Madison County, MT" title="Where Rusty works.">
         <p>
-          Based in Ennis and working across Madison County. If your town isn&apos;t listed, text anyway. Rusty will
-          tell you if it&apos;s a drive he can make.
+          Based in Ennis and working across Madison County and over to Big Sky. For new work he also drives to{" "}
+          {site.driveTo.join(" and ")}. If your town isn&apos;t listed, text anyway.
         </p>
       </PageHero>
 
       <section className="py-[72px] lg:py-28">
         <div className="mx-auto max-w-[1180px] px-4 sm:px-6">
-          <SectionHeader
-            title="Towns served"
-            intro={
-              site.towns.placeholder ? (
-                <p>
-                  <PhTag>Town list to confirm with Rusty</PhTag>
-                </p>
-              ) : undefined
-            }
-          />
+          <SectionHeader title="Towns served" intro={<p>Rusty has done jobs in every town on this list.</p>} />
           <ul className="mt-10 grid gap-6 sm:grid-cols-2">
             {groups.map((g) => (
               <li key={g.name} className="rounded-md border border-line bg-card p-6">
                 <p className="font-display text-xl font-bold text-navy">{g.name}</p>
                 <p className="mt-1 text-base text-graphite">{g.note}</p>
-                <p className="mt-4 text-lg">{g.towns.join(" · ")}</p>
+                <p className="mt-4 text-lg">
+                  {g.towns.map((t, i) => {
+                    const href = townHref(t);
+                    return (
+                      <span key={t}>
+                        {i > 0 && " · "}
+                        {href ? (
+                          <Link href={href} className="font-semibold text-navy underline underline-offset-4">
+                            {t}
+                          </Link>
+                        ) : (
+                          t
+                        )}
+                      </span>
+                    );
+                  })}
+                </p>
               </li>
             ))}
           </ul>

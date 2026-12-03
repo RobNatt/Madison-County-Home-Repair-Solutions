@@ -27,10 +27,18 @@ export const site = {
   /** From Rusty's business card. */
   email: { value: "madisonvalleyview@gmail.com", placeholder: false },
 
-  /** PLACEHOLDER: Montana contractor registration / license number. */
-  license: { value: "MT License #XXXXXX", placeholder: true },
+  /**
+   * Montana contractor registration number. Rusty's card says "Licensed + Insured"; he didn't
+   * have the number to hand on Dec 3. Set `value` to e.g. "MT Reg. #123456" once he sends it;
+   * while null the number simply isn't shown (it doesn't block indexing).
+   */
+  license: { value: null as string | null, placeholder: false },
+
+  /** Confirmed by Rusty Dec 3. Days not given yet, so schema leaves openingHours out. */
+  hours: "8am–7pm",
 
   address: {
+    /** Business address Rusty gave Dec 3. Google profile stays service-area unless customers visit. */
     street: "5078 Highway 287 North, Unit 8",
     locality: "Ennis",
     region: "MT",
@@ -38,10 +46,7 @@ export const site = {
     country: "US",
   },
 
-  /**
-   * PLACEHOLDER: towns roughly 40–50 miles from Ennis. Rusty must confirm
-   * which ones he actually travels to before this goes live.
-   */
+  /** Confirmed Dec 3: Rusty has done jobs in every town here (Big Sky = the Yellowstone Club). */
   towns: {
     value: [
       "Ennis",
@@ -57,9 +62,13 @@ export const site = {
       "Harrison",
       "Pony",
       "Norris",
+      "Big Sky",
     ],
     placeholder: false,
   },
+
+  /** Towns Rusty will drive to for new work but hasn't worked in yet (no town pages for these). */
+  driveTo: ["West Yellowstone", "Bozeman"],
 
   /** Default text pre-filled when someone taps "Text Rusty". */
   smsBody: "Hi Rusty, I have a job I'd like help with: ",
@@ -80,8 +89,8 @@ export const site = {
     rentals: true,
   },
 
-  /** PLACEHOLDER: drop the real logo into /public and set the path here. */
-  logo: { src: "/logo.svg" as string | null, placeholder: false },
+  /** Wordmark drawn from the business card lettering (Dec 3). */
+  logo: { src: "/logo-mark.svg" as string | null, placeholder: false },
 
   /**
    * Small accent marks from the business card (see design-system.md §5).

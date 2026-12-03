@@ -31,9 +31,11 @@ export function Footer() {
           <p className="mt-4 text-base">
             {site.address.street}, {site.address.locality}, {site.address.region} {site.address.postalCode}
           </p>
-          {!site.license.placeholder && (
-            <p className="mt-2 text-base">Licensed &amp; insured in Montana · {site.license.value}</p>
-          )}
+          <p className="mt-2 text-base">
+            Licensed &amp; insured in Montana{site.license.value ? ` · ${site.license.value}` : ""}
+            <br />
+            Calls and texts {site.hours}
+          </p>
         </div>
 
         <div>
