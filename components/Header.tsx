@@ -62,9 +62,21 @@ export function Header() {
               scrolled ? "scale-[0.8]" : "scale-100"
             }`}
           >
-            <LogoSlot dark={dark} />
+            {/* Tablet and up: the full lockup from Rusty's card (elk, name, gold rule, trout). */}
+            <Image
+              src={dark ? "/logo-header-light.svg" : "/logo-header.svg"}
+              alt=""
+              width={390}
+              height={50}
+              priority
+              className="hidden h-[50px] w-auto md:block lg:h-[56px]"
+            />
+            {/* Phones: elk tile + name, so the Text and Call buttons still fit. */}
+            <span className="contents md:hidden">
+              <LogoSlot dark={dark} />
+            </span>
             <span
-              className={`font-display text-[15px] font-extrabold leading-[1.1] sm:text-lg lg:text-xl ${
+              className={`font-display text-[15px] font-extrabold leading-[1.1] sm:text-lg md:hidden ${
                 dark ? "text-paper" : "text-navy"
               }`}
             >
