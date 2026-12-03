@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useId, useState, type FormEvent } from "react";
 import { site, smsHref } from "@/lib/site";
 
@@ -122,7 +123,10 @@ export function JobForm() {
         Got photos? Text them to Rusty after you send this.
       </p>
       <p className="mt-2 text-sm text-graphite">
-        By sending this, you agree Rusty can text or call you about your job at the number above. Msg &amp; data rates may apply. Reply STOP to opt out.
+        By sending this form, you agree to receive text messages from {site.owner} ({site.name}) at the number above
+        about your job request, scheduling, follow-up and occasional offers. Message frequency varies. Msg &amp; data
+        rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of service. See our{" "}
+        <Link href="/privacy" className="underline">Privacy Policy</Link> and <Link href="/terms" className="underline">Terms</Link>.
       </p>
 
       {/* Navy, not gold: gold is reserved for the main "Text Rusty" action (design-system.md §6.7) */}

@@ -4,7 +4,7 @@ import { subPages } from "@/lib/pages";
 import { nav, site } from "@/lib/site";
 
 /** Extra pages not in the main nav. */
-const extra = ["/service-area", "/faq", "/request-a-job", "/guides"];
+const extra = ["/service-area", "/faq", "/request-a-job", "/guides", "/privacy", "/terms"];
 
 // nav already omits the Rentals page when site.features.rentals is false; its sub-pages follow the same switch.
 export default function sitemap(): MetadataRoute.Sitemap {

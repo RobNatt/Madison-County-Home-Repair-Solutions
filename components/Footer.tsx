@@ -28,10 +28,12 @@ export function Footer() {
               <span className={site.email.placeholder ? "placeholder-mark" : ""}>{site.email.value}</span>
             </a>
           </p>
-          <p className="mt-6 text-base">
-            Licensed &amp; insured in Montana ·{" "}
-            <span className={site.license.placeholder ? "placeholder-mark" : ""}>{site.license.value}</span>
+          <p className="mt-4 text-base">
+            {site.address.street}, {site.address.locality}, {site.address.region} {site.address.postalCode}
           </p>
+          {!site.license.placeholder && (
+            <p className="mt-2 text-base">Licensed &amp; insured in Montana · {site.license.value}</p>
+          )}
         </div>
 
         <div>
@@ -59,7 +61,11 @@ export function Footer() {
           <p>
             © {new Date().getFullYear()} {site.name}. Owner-operated by {site.owner}.
           </p>
-          <PrivacyChoicesLink />
+          <p className="flex flex-wrap gap-x-5">
+            <Link href="/privacy" className="inline-flex min-h-11 items-center underline underline-offset-4">Privacy Policy</Link>
+            <Link href="/terms" className="inline-flex min-h-11 items-center underline underline-offset-4">Terms</Link>
+            <PrivacyChoicesLink />
+          </p>
           <AccentMark kind="elk" size={24} />
         </div>
       </div>

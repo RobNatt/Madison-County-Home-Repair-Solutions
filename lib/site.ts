@@ -31,6 +31,7 @@ export const site = {
   license: { value: "MT License #XXXXXX", placeholder: true },
 
   address: {
+    street: "5078 Highway 287 North, Unit 8",
     locality: "Ennis",
     region: "MT",
     postalCode: "59729",
