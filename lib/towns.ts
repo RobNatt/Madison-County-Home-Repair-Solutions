@@ -333,7 +333,7 @@ export const townPages: Town[] = [
     eyebrow: "Big Sky, MT",
     h1: "Carpentry and repairs for Big Sky homes.",
     intro:
-      "Rusty has worked on homes at the Yellowstone Club and takes jobs across Big Sky. If you own a place on the mountain and need a carpenter who'll take care of it like it's lived in, text him.",
+      "Rusty spent years working on homes at the Yellowstone Club, and takes jobs across Big Sky. If you own a place on the mountain and need a carpenter who'll take care of it like it's lived in, text him.",
     placeTitle: "Second homes that need someone local",
     place: [
       "Most homes in Big Sky are second homes, and owners are often a long way off when something needs doing. The work is finish-level carpentry, repairs between visits and a careful eye on a house that sits empty for weeks.",

@@ -1,5 +1,5 @@
 /**
- * PLACEHOLDER: the trades below come from the brief (remodels, carpentry, cabinetry,
+ * Confirmed by Rusty Dec 3 ("does it all"). The trades below come from the brief (remodels, carpentry, cabinetry,
  * paint, drywall repairs, flooring, tile). The one-line descriptions are deliberately
  * plain and make no promises; Rusty should read them and strike anything he doesn't do.
  */
@@ -15,7 +15,7 @@ export const services: Service[] = [
   { name: "Tile", line: "Cracked tile, failing grout and new tile work.", page: "repairs" },
 ];
 
-/** Repairs page: the small jobs people put off. PLACEHOLDER, confirm with Rusty. */
+/** Repairs page: the small jobs people put off. Confirmed Dec 3. */
 export const repairExamples = [
   "Doors that stick, sag or won't latch",
   "Drywall holes, cracks and water stains",
@@ -24,10 +24,11 @@ export const repairExamples = [
   "Damaged or squeaky flooring",
   "Paint touch-ups and whole rooms",
   "Cabinet doors and drawers that won't close right",
+  "Ceiling fan swaps and leaky faucets",
   "Punch lists: a handful of small things in one visit",
 ];
 
-/** Remodels & Carpentry page. PLACEHOLDER, confirm with Rusty. */
+/** Remodels & Carpentry page. Confirmed Dec 3. */
 export const remodelExamples = [
   { name: "Kitchen and bath updates", line: "New cabinets, counters, tile, floors and paint, in whatever combination the room needs." },
   { name: "Finish carpentry", line: "Trim, casing, baseboard and doors fitted to walls that are never quite square." },

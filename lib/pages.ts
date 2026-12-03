@@ -703,6 +703,8 @@ export const subPages: SubPage[] = [
       "Caulk around tubs, sinks and windows",
       "Trim and baseboard that's come loose",
       "Hanging shelves, mirrors and curtain rods",
+      "Swapping a ceiling fan or light fixture",
+      "Fixing a leaky faucet",
     ],
     confirm: false,
     localTitle: "Worth saving up",
@@ -906,7 +908,7 @@ export const subPages: SubPage[] = [
     faqs: [
       {
         q: "Do you fix the leak itself?",
-        a: "No. Plumbing and roofing are licensed trades. Rusty repairs the drywall, floors, trim and paint once the source has been fixed.",
+        a: "A dripping faucet, yes. A leak in a supply line, drain or roof goes to a licensed plumber or roofer. Rusty repairs the drywall, floors, trim and paint once the source has been fixed.",
       },
       {
         q: "How soon can the repairs start?",

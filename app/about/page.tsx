@@ -56,6 +56,13 @@ export default function AboutPage() {
               so you can&apos;t tell it was there, rehang the door that sticks, or work through a list of small jobs in
               one visit. He works by the hour, shows up when he says he will, and does the work himself.
             </p>
+            <p className="text-graphite">
+              He&apos;s hands-on every day. When a bigger job needs a crew, he brings in independent tradesmen who carry
+              their own licenses.
+            </p>
+            <blockquote className="font-display border-l-4 border-gold pl-5 text-2xl font-bold leading-snug text-navy">
+              &ldquo;A hole in drywall? I know how to fix that and make it look like it wasn&apos;t there.&rdquo;
+            </blockquote>
           </div>
         </div>
       </section>

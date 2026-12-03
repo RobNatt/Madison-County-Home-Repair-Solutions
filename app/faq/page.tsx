@@ -42,7 +42,11 @@ const faqs: Faq[] = [
   },
   {
     q: "Do you do plumbing, electrical or roofing?",
-    a: "Ask when you text. If a job needs another licensed trade, Rusty will say so before any work starts.",
+    a: "Small fixes, yes: swapping a ceiling fan or fixing a leaky faucet. Rusty isn't a licensed plumber, electrician or roofer, so bigger work in those trades goes to someone who is. He'll say which is which before any work starts.",
+  },
+  {
+    q: "Does Rusty do the work himself?",
+    a: "Yes. He's hands-on every day. When a bigger job needs a crew, he brings in independent tradesmen who carry their own licenses.",
   },
 ];
 

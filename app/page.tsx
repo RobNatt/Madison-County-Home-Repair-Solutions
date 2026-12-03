@@ -38,7 +38,8 @@ export default function HomePage() {
             <ContactPair className="mt-8" />
             <p className="font-display mt-8 text-xl font-bold text-navy">{site.tagline}</p>
             <p className="mt-2 text-base text-graphite">
-              Licensed &amp; insured in Montana · Run by {site.owner}, a natural carpenter
+              Licensed &amp; insured in Montana · Run by {site.owner}: a carpenter for 40+ years, and an Ennis local
+              for 35
               {site.license.value ? ` · ${site.license.value}` : ""}
             </p>
           </div>
@@ -149,6 +150,22 @@ export default function HomePage() {
           <p className="max-w-[60ch] text-xl font-semibold text-navy">
             Rusty is based right here in Ennis. Text him about the small job too.
           </p>
+        </div>
+      </section>
+
+      {/* ---------- In Rusty's words (from his Dec 2 intake call) ---------- */}
+      <section className="on-navy bg-navy py-[72px] text-paper lg:py-24">
+        <div className="mx-auto max-w-[1180px] px-4 sm:px-6">
+          <figure className="max-w-[40ch]">
+            <span aria-hidden="true" className="mb-6 block h-1 w-12 bg-gold" />
+            <blockquote className="font-display text-3xl font-bold leading-snug text-paper sm:text-4xl">
+              &ldquo;I do what I say I&apos;m going to do, and I show up.&rdquo;
+            </blockquote>
+            <figcaption className="mt-6 text-lg text-paper/85">
+              {site.owner}. Carpenter for 40+ years, in Ennis for 35. From custom homes at the Yellowstone Club to the
+              door that won&apos;t latch.
+            </figcaption>
+          </figure>
         </div>
       </section>
 
