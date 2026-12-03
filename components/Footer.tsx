@@ -67,6 +67,12 @@ export function Footer() {
             <Link href="/privacy" className="inline-flex min-h-11 items-center underline underline-offset-4">Privacy Policy</Link>
             <Link href="/terms" className="inline-flex min-h-11 items-center underline underline-offset-4">Terms</Link>
             <PrivacyChoicesLink />
+            <a
+              href="https://ntechdigital.solutions/"
+              className="inline-flex min-h-11 items-center underline-offset-4 hover:underline"
+            >
+              Website by N-Tech Digital Solutions
+            </a>
           </p>
           <AccentMark kind="elk" size={24} />
         </div>
