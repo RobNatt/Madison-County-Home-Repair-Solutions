@@ -4,9 +4,6 @@ import { useId, useState, type FormEvent } from "react";
 import { site, smsHref } from "@/lib/site";
 
 const HOW_SOON = ["As soon as possible", "Within a couple weeks", "Within a month or two", "No rush, just planning"] as const;
-const MAX_PHOTOS = 4;
-const MAX_TOTAL_BYTES = 4 * 1024 * 1024; // keeps the request under typical host body limits
-
 type Status =
   | { kind: "idle" }
   | { kind: "sending" }
@@ -15,29 +12,13 @@ type Status =
   | { kind: "error"; message: string };
 
 /**
- * Short job form near the top of Home (name, phone, town, what needs fixing, photos, how soon).
+ * Short job form near the top of Home (name, phone, town, what needs fixing, how soon).
  * Posts to /api/job-request. If that endpoint isn't wired to a destination yet, it says so
  * and offers to send the same details as a text, so a lead is never silently dropped.
  */
 export function JobForm() {
   const id = useId();
   const [status, setStatus] = useState<Status>({ kind: "idle" });
-  const [photoNote, setPhotoNote] = useState<string | null>(null);
-
-  function onPhotos(e: React.ChangeEvent<HTMLInputElement>) {
-    const files = Array.from(e.target.files ?? []);
-    const total = files.reduce((n, f) => n + f.size, 0);
-    if (files.length > MAX_PHOTOS) {
-      setPhotoNote(`Please pick up to ${MAX_PHOTOS} photos. You can text Rusty more after.`);
-      e.target.value = "";
-    } else if (total > MAX_TOTAL_BYTES) {
-      setPhotoNote("Those photos are too big to send here. Send the form without them, then text the photos to Rusty.");
-      e.target.value = "";
-    } else {
-      setPhotoNote(files.length ? `${files.length} photo${files.length > 1 ? "s" : ""} attached` : null);
-    }
-  }
-
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
@@ -54,7 +35,6 @@ export function JobForm() {
       if (res.ok) {
         setStatus({ kind: "sent" });
         form.reset();
-        setPhotoNote(null);
       } else if (res.status === 503) {
         setStatus({ kind: "fallback", body: summary });
       } else {
@@ -122,24 +102,6 @@ export function JobForm() {
             className={field}
           />
         </div>
-        <div className="sm:col-span-2">
-          <label htmlFor={`${id}-photos`} className={label}>
-            Photos <span className="font-normal text-graphite">(optional, up to {MAX_PHOTOS})</span>
-          </label>
-          <input
-            id={`${id}-photos`}
-            name="photos"
-            type="file"
-            accept="image/*"
-            multiple
-            onChange={onPhotos}
-            aria-describedby={`${id}-photo-note`}
-            className="mt-1 block w-full text-base text-graphite file:mr-3 file:min-h-12 file:rounded-sm file:border-2 file:border-navy file:bg-transparent file:px-4 file:font-semibold file:text-navy hover:file:bg-navy hover:file:text-paper"
-          />
-          <p id={`${id}-photo-note`} aria-live="polite" className="mt-1 text-base text-graphite">
-            {photoNote}
-          </p>
-        </div>
         <fieldset className="sm:col-span-2">
           <legend className={label}>How soon?</legend>
           <div className="mt-2 grid gap-2 sm:grid-cols-2">
@@ -155,6 +117,13 @@ export function JobForm() {
           </div>
         </fieldset>
       </div>
+
+      <p className="mt-5 text-base text-graphite">
+        Got photos? Text them to Rusty after you send this.
+      </p>
+      <p className="mt-2 text-sm text-graphite">
+        By sending this, you agree Rusty can text or call you about your job at the number above. Msg &amp; data rates may apply. Reply STOP to opt out.
+      </p>
 
       {/* Navy, not gold: gold is reserved for the main "Text Rusty" action (design-system.md §6.7) */}
       <button
