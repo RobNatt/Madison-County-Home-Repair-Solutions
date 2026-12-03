@@ -17,15 +17,15 @@ export const site = {
   /** PLACEHOLDER: set NEXT_PUBLIC_SITE_URL once the domain is bought. */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.example.com",
 
-  /** PLACEHOLDER: replace both values with Rusty's real number. */
+  /** Rusty's number from his sign-up (Dec 2). Swap for the Lead Inbox number once it's bought. */
   phone: {
-    display: "(406) XXX-XXXX",
-    e164: "+14060000000",
-    placeholder: true,
+    display: "(406) 581-4600",
+    e164: "+14065814600",
+    placeholder: false,
   },
 
-  /** PLACEHOLDER */
-  email: { value: "rusty@example.com", placeholder: true },
+  /** From Rusty's business card. */
+  email: { value: "madisonvalleyview@gmail.com", placeholder: false },
 
   /** PLACEHOLDER: Montana contractor registration / license number. */
   license: { value: "MT License #XXXXXX", placeholder: true },
