@@ -34,8 +34,9 @@ export const site = {
    */
   license: { value: null as string | null, placeholder: false },
 
-  /** Confirmed by Rusty Dec 3. Days not given yet, so schema leaves openingHours out. */
-  hours: "8am–7pm",
+  /** Rob, Dec 3: open 7 days, 8am–7pm (Rusty schedules the work as he likes). */
+  hours: "8am–7pm, 7 days a week",
+  openingHours: { opens: "08:00", closes: "19:00" },
 
   address: {
     /** Business address Rusty gave Dec 3. Google profile stays service-area unless customers visit. */

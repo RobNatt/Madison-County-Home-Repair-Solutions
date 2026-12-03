@@ -2,8 +2,7 @@ import { site } from "@/lib/site";
 
 /**
  * LocalBusiness (HomeAndConstructionBusiness) JSON-LD, rendered on every page from the root layout.
- * Deliberately has no aggregateRating, review or priceRange, and no openingHours until Rusty
- * confirms which days his 8am–7pm hours cover.
+ * Deliberately has no aggregateRating, review or priceRange. Hours: 8am–7pm, 7 days.
  */
 export function Schema() {
   const data = {
@@ -28,6 +27,12 @@ export function Schema() {
       "@type": "City",
       name: `${town}, MT`,
     })),
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      opens: site.openingHours.opens,
+      closes: site.openingHours.closes,
+    },
     knowsAbout: ["Home repair", "Remodeling", "Carpentry", "Cabinetry", "Painting", "Drywall repair", "Flooring", "Tile"],
     ...(site.logo.src ? { logo: `${site.url}/logo-mark.png`, image: `${site.url}/logo-wordmark.png` } : {}),
   };
