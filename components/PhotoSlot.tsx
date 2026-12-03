@@ -49,7 +49,7 @@ export function PhotoSlot({
   }
 
   if (photo.src) {
-    return (
+    const img = (
       <Image
         src={photo.src}
         alt={photo.alt}
@@ -57,8 +57,18 @@ export function PhotoSlot({
         height={photo.ratio === "4/5" ? 1500 : photo.ratio === "3/2" ? 800 : 900}
         sizes={sizes}
         priority={priority}
-        className={`${ratio} w-full rounded-md object-cover ${className}`}
+        className={`${ratio} w-full rounded-md object-cover ${photo.generated ? "" : className}`}
       />
+    );
+    if (!photo.generated) return img;
+    // AI stand-in: always labeled, so it never passes as a photo of Rusty's work.
+    return (
+      <figure className={`relative ${className}`}>
+        {img}
+        <figcaption className="absolute bottom-2 right-2 rounded-sm bg-navy-deep/75 px-2 py-0.5 text-xs font-semibold tracking-wide text-paper">
+          Illustration
+        </figcaption>
+      </figure>
     );
   }
 

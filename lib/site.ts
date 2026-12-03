@@ -95,11 +95,12 @@ export const site = {
 
   /**
    * Small accent marks from the business card (see design-system.md §5).
-   * Leave null until clean SVGs are traced from the card; nothing renders until then.
+   * Redrawn 3 Dec 2026 as clean silhouettes in the card's style (the card's own art is too
+   * low-res to trace). Gold-light, for navy backgrounds.
    */
   marks: {
-    elk: null as string | null, // e.g. "/marks/elk.svg"
-    trout: null as string | null, // e.g. "/marks/trout.svg"
+    elk: "/marks/elk.svg" as string | null,
+    trout: "/marks/trout.svg" as string | null,
   },
 } as const;
 
