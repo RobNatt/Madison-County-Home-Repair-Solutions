@@ -393,8 +393,8 @@ export const subPages: SubPage[] = [
     photo: photo("Slot 25", "Second homes page: a valley cabin job", "A cabin or second home Rusty works on, outside, with the valley behind. Landscape.", "second-home-1.jpg"),
     related: [
       ["/rentals-second-homes/vacation-rentals", "Repairs between rental guests"],
-      ["/repairs", "Home repairs"],
-      ["/remodels-carpentry/custom-carpentry", "Custom carpentry & built-ins"],
+      ["/guides/winterize-montana-cabin", "Guide: winterizing a Montana cabin"],
+      ["/guides/hiring-from-out-of-state", "Guide: hiring help from out of state"],
     ],
     ctaTitle: "Own a place here but live somewhere else?",
     ctaText: "Text Rusty the address, what needs doing and how he'd get in.",
@@ -445,6 +445,336 @@ export const subPages: SubPage[] = [
     ],
     ctaTitle: "Rental needs a fix before the next guests?",
     ctaText: "Text Rusty the address, a photo and the next check-in date.",
+  },
+  // ---- Phase 2 (3 Dec 2026) ----
+  {
+    hub: "remodels-carpentry",
+    slug: "basements-rooms",
+    name: "Basements & room conversions",
+    card: "Turn a basement, spare room or mudroom into something you use.",
+    metaTitle: "Basement Finishing & Room Conversions in Ennis, MT",
+    metaDescription:
+      "Basement finishing and room conversions in Ennis, MT: framing, drywall, trim, doors and floors to turn unused space into a room you use. Text Rusty photos.",
+    eyebrow: "Basements & room conversions · Ennis, MT",
+    h1: "Rooms that should be something else.",
+    intro:
+      "The basement that's just storage, the spare room nobody sleeps in, the back entry that collects every boot in the house. Send Rusty photos of the space and what you'd use it for.",
+    listTitle: "What a room conversion can include",
+    listIntro: "The carpentry and finish work that turns a space into a room.",
+    items: [
+      "Framing new walls and closets",
+      "Drywall, tape and finish",
+      "Doors, trim and baseboard",
+      "Flooring suited to a basement or mudroom",
+      "Built-in storage and shelving",
+      "Paint to finish",
+    ],
+    confirm: true,
+    localTitle: "Before a basement gets finished",
+    local: [
+      "Basements in the valley can stay cool and damp, and some take water in a big spring melt. Finishing over a damp wall traps the problem, so moisture gets checked before any framing goes up.",
+      "A converted room may need its own electrical or heating work from a licensed trade. Rusty will say up front which parts are his and which need someone else.",
+    ],
+    faqs: [
+      {
+        q: "Can a basement be finished in stages?",
+        a: "Often, yes. Framing and drywall one area, then floors and trim later. Talk it through with Rusty when he sees the space.",
+      },
+      {
+        q: "What should I send first?",
+        a: "Photos of the space from each corner, the rough size, and what you want the room to be.",
+      },
+    ],
+    photo: photo("Slot 12", "Basements page: a finished room", "A basement or room Rusty finished, wide shot. Landscape.", "room-conversion-1.jpg"),
+    related: [
+      ["/remodels-carpentry/custom-carpentry", "Custom carpentry & built-ins"],
+      ["/repairs/drywall", "Drywall repair"],
+      ["/repairs/flooring", "Flooring installation & repair"],
+    ],
+    ctaTitle: "Got a room that isn't pulling its weight?",
+    ctaText: "Text Rusty photos of the space and what you'd use it for.",
+  },
+  {
+    hub: "remodels-carpentry",
+    slug: "cabinets",
+    name: "Cabinets",
+    card: "Cabinets hung, adjusted, repaired or built to fit.",
+    metaTitle: "Cabinet Installation & Repair in Ennis, MT",
+    metaDescription:
+      "Cabinet installation and repair in Ennis, MT: new cabinets hung level, sagging doors and drawers fixed, and cabinets built for awkward spaces.",
+    eyebrow: "Cabinets · Ennis, MT",
+    h1: "Cabinets hung level, fixed, or built for the space.",
+    intro:
+      "New boxed cabinets that need hanging, old ones with doors that won't close, or a corner where nothing off the shelf fits. Text Rusty photos and say which it is.",
+    listTitle: "Cabinet work Rusty takes on",
+    listIntro: "Kitchens, baths, laundry rooms and garages.",
+    items: [
+      "Installing new kitchen and bath cabinets",
+      "Doors that sag, rub or won't stay shut",
+      "Drawers that stick or fall off their slides",
+      "New hinges, slides and hardware",
+      "Cabinets built to fit an odd space",
+      "Moving or adding a cabinet in an existing run",
+    ],
+    confirm: true,
+    localTitle: "Cabinets in houses that move",
+    local: [
+      "Older valley homes and cabins often have floors and walls that aren't level, so a cabinet run gets shimmed and scribed to look straight even when the room isn't.",
+      "Dry winter air shrinks wood doors and face frames. A door that rubs in July and gaps in January usually needs a hinge adjustment, not replacing.",
+    ],
+    faqs: [
+      {
+        q: "Can you install cabinets I bought myself?",
+        a: "Ask Rusty when you text. Send the product name or a photo of the boxes and a photo of the room.",
+      },
+      {
+        q: "Is it worth fixing old cabinets?",
+        a: "Often. Solid old boxes with new hinges, slides and paint can outlast cheap new ones. Rusty will tell you what he thinks after seeing them.",
+      },
+    ],
+    photo: photo("Slot 15", "Cabinets page: installed cabinets", "A cabinet run Rusty installed or built. Landscape, daylight.", "cabinets-1.jpg"),
+    related: [
+      ["/remodels-carpentry/kitchens", "Kitchen remodeling"],
+      ["/remodels-carpentry/custom-carpentry", "Custom carpentry & built-ins"],
+      ["/remodels-carpentry/bathrooms", "Bathroom remodeling"],
+    ],
+    ctaTitle: "Cabinets that need hanging or fixing?",
+    ctaText: "Text Rusty a photo of the cabinets and the room.",
+  },
+  {
+    hub: "repairs",
+    slug: "flooring",
+    name: "Flooring installation & repair",
+    card: "Repairs, replacements and new floors.",
+    metaTitle: "Flooring Installation & Repair in Ennis, MT",
+    metaDescription:
+      "Flooring installation and repair in Ennis, MT: damaged boards replaced, squeaks fixed, and new floors put down in homes, cabins and rentals.",
+    eyebrow: "Flooring · Ennis, MT",
+    h1: "Floors fixed, replaced or put down new.",
+    intro:
+      "A soft spot, a squeak, boards lifting after a leak, or a floor that's just worn out. Send Rusty a photo of the floor and the room, and say what's underneath if you know.",
+    listTitle: "Flooring work Rusty takes on",
+    listIntro: "Repairs and new floors.",
+    items: [
+      "Replacing damaged boards or planks",
+      "Fixing squeaks and soft spots",
+      "New floors after the old one comes up",
+      "Transitions and thresholds between rooms",
+      "Baseboard and trim after a new floor",
+      "Subfloor repair where it's needed",
+    ],
+    confirm: true,
+    localTitle: "Floors that see boots and snow",
+    local: [
+      "Entries and mudrooms in the valley take snow, mud and grit most of the year, so the floor there needs to handle water better than a bedroom floor does.",
+      "Wood floors move with Montana's dry winters and damp springs. Leaving the right gap at the walls is what stops a new floor from buckling the first spring.",
+    ],
+    faqs: [
+      {
+        q: "Can you fix part of a floor without replacing it all?",
+        a: "Often. Matching old flooring can be hard, so send a close-up and Rusty will tell you if a patch will blend in.",
+      },
+      {
+        q: "Which floor is best for a cabin or mudroom?",
+        a: "It depends on how the room is used, heated and how wet it gets. Ask Rusty when he sees the space.",
+      },
+    ],
+    photo: photo("Slot 19", "Flooring page: a finished floor", "A floor Rusty put down or repaired, low angle, daylight. Landscape.", "flooring-1.jpg"),
+    related: [
+      ["/repairs/tile", "Tile & grout repair"],
+      ["/remodels-carpentry/finish-carpentry", "Finish carpentry & trim"],
+      ["/remodels-carpentry/basements-rooms", "Basements & room conversions"],
+    ],
+    ctaTitle: "Floor that needs work?",
+    ctaText: "Text Rusty a photo of the floor and the room.",
+  },
+  {
+    hub: "repairs",
+    slug: "tile",
+    name: "Tile & grout repair",
+    card: "Cracked tile, crumbling grout and new tile work.",
+    metaTitle: "Tile & Grout Repair in Ennis, MT",
+    metaDescription:
+      "Tile and grout repair in Ennis, MT: cracked tiles replaced, grout redone, and new tile on floors, backsplashes and showers.",
+    eyebrow: "Tile & grout · Ennis, MT",
+    h1: "Cracked tile and tired grout, put right.",
+    intro:
+      "One cracked tile, grout that's crumbling or stained, or a backsplash you've wanted for years. Send Rusty a close-up and a photo of the whole area.",
+    listTitle: "Tile work Rusty takes on",
+    listIntro: "Repairs and new tile.",
+    items: [
+      "Replacing cracked or loose tiles",
+      "Regrouting floors, walls and showers",
+      "Recaulking tubs and showers",
+      "New backsplashes",
+      "Floor tile in baths, entries and kitchens",
+      "Finding out why tile keeps cracking",
+    ],
+    confirm: true,
+    localTitle: "Why tile cracks in the valley",
+    local: [
+      "Tile cracks when the floor under it flexes or moves. Older homes and cabins with springy floors crack tile over and over until the floor is stiffened.",
+      "Spare tiles from the original job make a repair blend in. Check the garage or crawlspace before you text, and send a photo if you find a box.",
+    ],
+    faqs: [
+      {
+        q: "Should I regrout or retile?",
+        a: "If the tiles are sound and only the grout is failing, regrouting is often enough. If tiles are loose or cracked across a whole area, the base may be the problem. Rusty will say which after a look.",
+      },
+      {
+        q: "Can you match my old tile?",
+        a: "Sometimes. Leftover tiles help the most. Otherwise Rusty will tell you how close a match is likely to be.",
+      },
+    ],
+    photo: photo("Slot 20", "Tile page: before and after", "Before and after of a tile or grout repair, same angle. Landscape.", "tile-1.jpg"),
+    related: [
+      ["/remodels-carpentry/bathrooms", "Bathroom remodeling"],
+      ["/repairs/flooring", "Flooring installation & repair"],
+      ["/remodels-carpentry/kitchens", "Kitchen remodeling"],
+    ],
+    ctaTitle: "Tile or grout that needs fixing?",
+    ctaText: "Text Rusty a close-up and a photo of the whole area.",
+  },
+  {
+    hub: "repairs",
+    slug: "doors",
+    name: "Door repair",
+    card: "Doors that stick, sag, drag or won't latch.",
+    metaTitle: "Door Repair & Installation in Ennis, MT",
+    metaDescription:
+      "Door repair in Ennis, MT: doors that stick, sag, drag or won't latch, adjusted or rehung, plus new interior and exterior doors installed.",
+    eyebrow: "Door repair · Ennis, MT",
+    h1: "Doors that stick, sag or won't latch.",
+    intro:
+      "Most door problems are small fixes: a loose hinge, a strike plate out of line, a door that swelled. Text Rusty a video of the door opening and closing, and he'll have a good idea before he comes out.",
+    listTitle: "Door work Rusty takes on",
+    listIntro: "Interior and exterior doors.",
+    items: [
+      "Doors that stick or rub at the top",
+      "Sagging doors and loose hinges",
+      "Latches and locks that won't catch",
+      "Doors that drag on the floor",
+      "New interior and exterior doors hung",
+      "Weatherstrip and thresholds on drafty doors",
+    ],
+    confirm: true,
+    localTitle: "Seasonal doors",
+    local: [
+      "Many valley doors stick in spring and fit fine by fall. Wood swells with moisture and shrinks in dry cold, and houses settle with frost. Adjusting a door is often better than planing it, because a planed door can gap in winter.",
+      "A drafty exterior door costs heat all winter. New weatherstrip and a threshold adjustment are small jobs worth adding to a list.",
+    ],
+    faqs: [
+      {
+        q: "What should I send?",
+        a: "A short video of the door opening and closing, and a photo of the latch side. That usually shows the problem.",
+      },
+      {
+        q: "Is one sticking door worth a visit?",
+        a: "Yes, or add it to a list of small jobs so it's done in one trip.",
+      },
+    ],
+    photo: photo("Slot 21", "Doors page: a door job", "A door Rusty rehung or installed, with the trim. Portrait or landscape.", "door-1.jpg"),
+    related: [
+      ["/repairs/punch-lists", "Punch lists & small jobs"],
+      ["/remodels-carpentry/finish-carpentry", "Finish carpentry & trim"],
+      ["/repairs", "Home repairs"],
+    ],
+    ctaTitle: "Door giving you trouble?",
+    ctaText: "Text Rusty a short video of it opening and closing.",
+  },
+  {
+    hub: "repairs",
+    slug: "punch-lists",
+    name: "Punch lists & small jobs",
+    card: "A handful of small fixes, done in one visit.",
+    metaTitle: "Handyman Punch Lists & Small Jobs in Ennis, MT",
+    metaDescription:
+      "Small jobs and punch lists in Ennis, MT: save up the little fixes around the house and get them done in one visit, billed by the hour.",
+    eyebrow: "Punch lists · Ennis, MT",
+    h1: "The list of small things, done in one visit.",
+    intro:
+      "A loose railing, two sticking doors, a towel bar, a patch by the light switch. None is worth a trip on its own; together they're a good morning's work. Text Rusty the list with a photo of each.",
+    listTitle: "What goes on a typical list",
+    listIntro: "Anything small. Mix and match.",
+    items: [
+      "Loose railings, towel bars and hooks",
+      "Sticking doors and drawers",
+      "Small drywall patches and touch-up paint",
+      "Caulk around tubs, sinks and windows",
+      "Trim and baseboard that's come loose",
+      "Hanging shelves, mirrors and curtain rods",
+    ],
+    confirm: true,
+    localTitle: "Worth saving up",
+    local: [
+      "Out here a trip to the job is part of every visit, so one list done in a morning is better value than five separate calls. Keep a note on the fridge and text it when it's long enough.",
+      "Before a sale, or before guests arrive at a rental, a punch list is the quickest way to make a place look cared for.",
+    ],
+    faqs: [
+      {
+        q: "How is a punch list billed?",
+        a: "By the hour, like other repairs. Ask Rusty for his rate when you text.",
+      },
+      {
+        q: "How do I send the list?",
+        a: "A text with one line per job and a photo of each is perfect.",
+      },
+    ],
+    photo: photo("Slot 23", "Punch lists page: small job", "Rusty fixing something small: a railing, a hinge, a patch. Landscape.", "punch-list-1.jpg"),
+    related: [
+      ["/repairs/doors", "Door repair"],
+      ["/guides/handyman-cost-rural-montana", "Guide: what affects the cost"],
+      ["/rentals-second-homes/vacation-rentals", "Repairs between rental guests"],
+    ],
+    ctaTitle: "Got a list going?",
+    ctaText: "Text Rusty the list with a photo of each item.",
+  },
+  {
+    hub: "rentals-second-homes",
+    slug: "property-managers",
+    name: "For property managers",
+    card: "A carpenter you can hand the list to.",
+    metaTitle: "Repairs for Property Managers in the Madison Valley",
+    metaDescription:
+      "Repairs and punch lists for property managers in Ennis and the Madison Valley: hand Rusty the list, get photos back when it's done.",
+    eyebrow: "Property managers · Madison Valley",
+    h1: "For managers who need a carpenter they can hand the list to.",
+    intro:
+      "If you look after cabins and rentals for owners who live elsewhere, Rusty can work through your repair lists and send photos back so you can report to the owner.",
+    listTitle: "How Rusty works with managers",
+    listIntro: "Set it up once, then text the jobs.",
+    items: [
+      "Punch lists from your inspections",
+      "Repairs between guests",
+      "Pre-season and end-of-season lists",
+      "Photos of every finished job",
+      "Access arranged through you, not the owner",
+      "Invoices to you or the owner, set up once",
+    ],
+    confirm: true,
+    localTitle: "Why one local carpenter helps",
+    local: [
+      "Managing homes for out-of-town owners means a lot of small repairs at short notice. One carpenter who already knows the properties saves you explaining access and quirks every time.",
+      "Tell Rusty which properties you manage and how you want jobs sent, and he'll fit them into his schedule as best he can.",
+    ],
+    faqs: [
+      {
+        q: "Can I send several properties' lists at once?",
+        a: "Yes. One text per property, with the address, the list and photos, keeps it clear.",
+      },
+      {
+        q: "Who gets the invoice?",
+        a: "Tell Rusty when you set things up, whether it goes to you or straight to the owner.",
+      },
+    ],
+    photo: photo("Slot 29", "Property managers page: a rental job", "A rental property Rusty works on, outside or a finished repair. Landscape.", "manager-1.jpg"),
+    related: [
+      ["/rentals-second-homes/vacation-rentals", "Repairs between rental guests"],
+      ["/rentals-second-homes/second-home-maintenance", "Second-home maintenance"],
+      ["/repairs/punch-lists", "Punch lists & small jobs"],
+    ],
+    ctaTitle: "Managing homes in the valley?",
+    ctaText: "Text Rusty how many properties you look after and how you'd like to send jobs.",
   },
 ];
 
