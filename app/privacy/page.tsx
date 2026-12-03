@@ -55,6 +55,13 @@ export default function PrivacyPage() {
         also share information if the law requires it.
       </p>
 
+      <h2>How we keep it safe</h2>
+      <p>
+        Your information is stored with our service providers, who use encryption in transit (HTTPS) and access controls.
+        Only {site.owner} and the people who help run this business can see your records, and only to serve you. No
+        method of storage or transmission is completely secure, but we take reasonable steps to protect your information.
+      </p>
+
       <h2>How long we keep it</h2>
       <p>We keep customer records for as long as we need them to serve you and keep our business records, then delete them.</p>
 

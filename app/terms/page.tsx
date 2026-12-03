@@ -44,6 +44,9 @@ export default function TermsPage() {
         <li>
           <strong>Help:</strong> reply HELP, or call {site.phone.display}, or email {site.email.value}.
         </li>
+        <li>
+          <strong>Age:</strong> you must be 18 or older to sign up for text messages.
+        </li>
         <li>Carriers are not liable for delayed or undelivered messages.</li>
         <li>Agreeing to texts is not a condition of hiring {site.owner}.</li>
         <li>
