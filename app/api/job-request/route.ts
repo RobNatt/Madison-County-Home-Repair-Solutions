@@ -37,6 +37,8 @@ export async function POST(req: Request) {
     ...payload,
     first_name: first,
     last_name: rest.join(" "),
+    sms_consent_service: data.get("sms_consent_service") === "yes" ? "yes" : "no",
+    sms_consent_marketing: data.get("sms_consent_marketing") === "yes" ? "yes" : "no",
     source: "Website job form",
     submitted_at: new Date().toISOString(),
   };

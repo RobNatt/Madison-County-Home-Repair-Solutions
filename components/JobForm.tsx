@@ -71,7 +71,7 @@ export function JobForm() {
       <h2 id={`${id}-title`} className="font-display text-2xl font-bold">
         Tell Rusty what needs fixing
       </h2>
-      <p className="mt-1 text-base text-graphite">Takes a minute. He&apos;ll get back to you by text or phone.</p>
+      <p className="mt-1 text-base text-graphite">Takes a minute. He&apos;ll get back to you by phone, or by text if you tick the box below.</p>
 
       <div className="mt-5 grid gap-4 sm:grid-cols-2">
         <div>
@@ -122,12 +122,29 @@ export function JobForm() {
       <p className="mt-5 text-base text-graphite">
         Got photos? Text them to Rusty after you send this.
       </p>
-      <p className="mt-2 text-sm text-graphite">
-        By sending this form, you agree to receive text messages from {site.owner} ({site.name}) at the number above
-        about your job request, scheduling, follow-up and occasional offers. Message frequency varies. Msg &amp; data
-        rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of service. See our{" "}
-        <Link href="/privacy" className="underline">Privacy Policy</Link> and <Link href="/terms" className="underline">Terms</Link>.
-      </p>
+      <div className="mt-4 space-y-3 text-sm text-graphite">
+        <label className="flex items-start gap-3">
+          <input type="checkbox" name="sms_consent_service" value="yes" className="mt-1 size-5 shrink-0 accent-navy" />
+          <span>
+            I agree to receive text messages from {site.owner} ({site.name}) about this job request, scheduling and
+            follow-up at the number above. Message frequency varies. Msg &amp; data rates may apply. Reply HELP for help,
+            STOP to opt out.
+          </span>
+        </label>
+        <label className="flex items-start gap-3">
+          <input type="checkbox" name="sms_consent_marketing" value="yes" className="mt-1 size-5 shrink-0 accent-navy" />
+          <span>
+            I agree to receive occasional texts from {site.owner} ({site.name}) asking if I have more work, and asking
+            for a review. Message frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.
+          </span>
+        </label>
+        <p>
+          Both boxes are optional. You don&apos;t have to agree to texts to send a job request; Rusty will call you
+          instead. See our <Link href="/privacy" className="underline">Privacy Policy</Link> and{" "}
+          <Link href="/terms" className="underline">Terms</Link>. We never share your number or text consent with
+          anyone.
+        </p>
+      </div>
 
       {/* Navy, not gold: gold is reserved for the main "Text Rusty" action (design-system.md §6.7) */}
       <button
