@@ -1,6 +1,9 @@
 import Image from "next/image";
 import type { PhotoSlotData, Ratio } from "@/lib/photos";
 
+/** Set NEXT_PUBLIC_SHOW_PHOTO_SLOTS=1 locally to see the labeled empty slots while adding photos. */
+const showEmptySlots = process.env.NEXT_PUBLIC_SHOW_PHOTO_SLOTS === "1";
+
 const ratioCls: Record<Ratio, string> = {
   "4/3": "aspect-[4/3]",
   "3/2": "aspect-[3/2]",
@@ -39,6 +42,9 @@ export function PhotoSlot({
       />
     );
   }
+
+  // No real photo yet: show nothing on the live site (never a stand-in or a "photo goes here" box).
+  if (!showEmptySlots) return null;
 
   return (
     <figure

@@ -1,19 +1,15 @@
 import type { ReactNode } from "react";
 
-/** Inline text that Rusty still has to confirm. Dashed cedar underline + tooltip. */
-export function Ph({ children, note = "Placeholder: confirm with Rusty" }: { children: ReactNode; note?: string }) {
-  return (
-    <span className="placeholder-mark" title={note} data-placeholder>
-      {children}
-    </span>
-  );
+/**
+ * Was: inline text Rusty still had to confirm (dashed underline). Everything wrapped in it has
+ * now been confirmed, so it renders as plain text. Keep wrapping new unconfirmed text in it
+ * only together with a PLACEHOLDERS entry in lib/site.ts.
+ */
+export function Ph({ children }: { children: ReactNode; note?: string }) {
+  return <>{children}</>;
 }
 
-/** Small tag for a block of content that needs confirming. */
-export function PhTag({ children = "Placeholder: confirm with Rusty" }: { children?: ReactNode }) {
-  return (
-    <span className="text-label inline-block rounded-sm border border-dashed border-cedar px-2 py-1 text-cedar" data-placeholder>
-      {children}
-    </span>
-  );
+/** Was: a "confirm with Rusty" tag. Hidden on the live site. */
+export function PhTag(_props: { children?: ReactNode }) {
+  return null;
 }

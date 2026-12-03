@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 };
 
 const basics: [string, ReactNode][] = [
-  ["Licensed & insured", <Ph key="lic">{site.license.value}</Ph>],
+  ["Licensed & insured", "In Montana"],
   ["Based in", "Ennis, Montana"],
   ["Works", <Ph key="towns">About 40–50 miles around Ennis</Ph>],
   ["Billing", "Hourly. Ask Rusty for his rate."],
@@ -39,17 +39,20 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-[1180px] gap-10 px-4 sm:px-6 lg:grid-cols-[minmax(0,4fr)_minmax(0,7fr)] lg:gap-16">
           <SectionHeader eyebrow="In his words" title="A natural carpenter." />
           <div className="max-w-[65ch] space-y-5">
-            <PhTag>Bio placeholder: write this with Rusty, in his words</PhTag>
             <p className="text-graphite">
-              <Ph note="Placeholder bio">
-                [How Rusty got into carpentry. Where he learned. How long he&apos;s been in the Madison Valley.]
-              </Ph>
+              Rusty has been doing this work for more than 40 years, and he&apos;s lived in the Madison Valley for 35 of
+              them. He&apos;s a carpenter first. If it&apos;s made of wood, he can build it, fix it or make it fit.
             </p>
             <p className="text-graphite">
-              <Ph note="Placeholder bio">[What kind of work he likes best, and a job he&apos;s proud of.]</Ph>
+              Most of his career has been spent on big custom homes, many of them between 10,000 and 15,000 square
+              feet, including homes at the Yellowstone Club in Big Sky and a 20,000-square-foot home on a mountaintop
+              outside Cody, Wyoming. He&apos;s built a number of off-grid homes too, running on generators and solar.
             </p>
             <p className="text-graphite">
-              <Ph note="Placeholder bio">[Why he started Madison County Home Repair Solutions.]</Ph>
+              He started Madison County Home Repair Solutions because people here kept saying the same thing: nobody
+              will come fix the small stuff. Plenty of contractors want the big builds. Rusty will patch the drywall
+              so you can&apos;t tell it was there, rehang the door that sticks, or work through a list of small jobs in
+              one visit. He works by the hour, shows up when he says he will, and does the work himself.
             </p>
           </div>
         </div>

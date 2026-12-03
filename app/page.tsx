@@ -40,8 +40,8 @@ export default function HomePage() {
             <ContactPair className="mt-8" />
             <p className="font-display mt-8 text-xl font-bold text-navy">{site.tagline}</p>
             <p className="mt-2 text-base text-graphite">
-              Licensed &amp; insured in Montana · Run by {site.owner}, a natural carpenter ·{" "}
-              <Ph>{site.license.value}</Ph>
+              Licensed &amp; insured in Montana · Run by {site.owner}, a natural carpenter
+              {!site.license.placeholder && <> · {site.license.value}</>}
             </p>
           </div>
           {/* DOM order = phone order: copy, form, then photo. Desktop puts the form in the right column. */}
@@ -157,7 +157,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ---------- Recent work strip ---------- */}
+      {/* ---------- Recent work strip (only once there are real job photos) ---------- */}
+      {recentWork.some((w) => w.src) && (
+        <>
       <section className="overflow-hidden py-[72px] lg:py-28">
         <div className="mx-auto max-w-[1180px] px-4 sm:px-6">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
@@ -170,6 +172,8 @@ export default function HomePage() {
           <WorkStrip items={recentWork} />
         </div>
       </section>
+        </>
+      )}
 
       {/* ---------- Towns served ---------- */}
       <section className="border-y border-line bg-card py-[72px] lg:py-28">

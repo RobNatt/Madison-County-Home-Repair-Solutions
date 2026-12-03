@@ -11,7 +11,8 @@ export type WorkItem = PhotoSlotData & { caption: string; detail?: string };
  * Recent-work strip (design-system.md §7.2): native horizontal scroll with snap, no autoplay,
  * the next photo peeks on mobile, and prev/next buttons on desktop.
  */
-export function WorkStrip({ items }: { items: WorkItem[] }) {
+export function WorkStrip({ items: all }: { items: WorkItem[] }) {
+  const items = all.filter((i) => i.src);
   const track = useRef<HTMLUListElement>(null);
   const [atStart, setAtStart] = useState(true);
   const [atEnd, setAtEnd] = useState(false);
@@ -42,6 +43,8 @@ export function WorkStrip({ items }: { items: WorkItem[] }) {
 
   const btn =
     "grid size-11 place-items-center rounded-sm border-2 border-navy text-navy transition-colors hover:bg-navy hover:text-paper disabled:invisible";
+
+  if (items.length === 0) return null;
 
   return (
     <div>

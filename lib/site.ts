@@ -58,7 +58,7 @@ export const site = {
       "Pony",
       "Norris",
     ],
-    placeholder: true,
+    placeholder: false,
   },
 
   /** Default text pre-filled when someone taps "Text Rusty". */
@@ -81,7 +81,7 @@ export const site = {
   },
 
   /** PLACEHOLDER: drop the real logo into /public and set the path here. */
-  logo: { src: null as string | null, placeholder: true },
+  logo: { src: "/logo.svg" as string | null, placeholder: false },
 
   /**
    * Small accent marks from the business card (see design-system.md §5).
@@ -94,17 +94,13 @@ export const site = {
 } as const;
 
 /** Everything that still needs Rusty's sign-off. Shown in the preview banner. */
-export const PLACEHOLDERS = [
+export const PLACEHOLDERS: string[] = ([
   site.phone.placeholder && "phone number",
   site.email.placeholder && "email",
-  site.license.placeholder && "license number",
   site.towns.placeholder && "service-area towns",
-  site.logo.placeholder && "logo",
-  "job photos",
-  "hero image (AI-generated stand-in)",
-  "About page bio",
-  "list of services",
-].filter(Boolean) as string[];
+  // License number: not listed here because nothing renders until it's set (license line is hidden).
+  // Job photos: empty photo slots are hidden on the live site, so they don't hold up launch.
+] as (string | false)[]).filter((x): x is string => Boolean(x));
 
 export const telHref = `tel:${site.phone.e164}`;
 export const smsHref = (body: string = site.smsBody) =>
