@@ -1,11 +1,18 @@
 import type { MetadataRoute } from "next";
+import { subPages } from "@/lib/pages";
 import { nav, site } from "@/lib/site";
 
-// nav already omits the Rentals page when site.features.rentals is false.
+/** Extra pages not in the main nav. */
+const extra = ["/service-area", "/faq", "/request-a-job"];
+
+// nav already omits the Rentals page when site.features.rentals is false; its sub-pages follow the same switch.
 export default function sitemap(): MetadataRoute.Sitemap {
-  return nav.map((item) => ({
-    url: `${site.url}${item.href === "/" ? "" : item.href}`,
-    changeFrequency: "monthly",
-    priority: item.href === "/" ? 1 : 0.8,
+  const subs = subPages
+    .filter((p) => p.hub !== "rentals-second-homes" || site.features.rentals)
+    .map((p) => `/${p.hub}/${p.slug}`);
+  return [...nav.map((n) => n.href), ...subs, ...extra].map((href) => ({
+    url: `${site.url}${href === "/" ? "" : href}`,
+    changeFrequency: "monthly" as const,
+    priority: href === "/" ? 1 : 0.8,
   }));
 }

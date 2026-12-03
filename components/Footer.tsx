@@ -3,6 +3,12 @@ import { nav, site, smsHref, telHref } from "@/lib/site";
 import { AccentMark } from "./AccentMark";
 import { PrivacyChoicesLink } from "./ConsentBanner";
 
+const footerExtra = [
+  { href: "/service-area", label: "Towns served" },
+  { href: "/faq", label: "Questions" },
+  { href: "/request-a-job", label: "Request a job" },
+];
+
 export function Footer() {
   return (
     <footer className="on-navy bg-navy-deep text-paper/90">
@@ -37,7 +43,7 @@ export function Footer() {
         <nav aria-label="Footer">
           <p className="text-label text-gold-light">Pages</p>
           <ul className="mt-2">
-            {nav.map((item) => (
+            {[...nav, ...footerExtra].map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">
                   {item.label}

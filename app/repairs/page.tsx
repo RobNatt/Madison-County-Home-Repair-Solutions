@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { CtaBand } from "@/components/CtaBand";
+import { SubPageLinks } from "@/components/SubPageView";
+import { subPagesFor } from "@/lib/pages";
 import { PageHero } from "@/components/PageHero";
 import { Ph, PhTag } from "@/components/Placeholder";
 import { PhotoSlot } from "@/components/PhotoSlot";
@@ -92,6 +94,8 @@ export default function RepairsPage() {
           </aside>
         </div>
       </section>
+
+      <SubPageLinks title="More on repairs" pages={subPagesFor("repairs")} />
 
       <CtaBand title="Got a repair that's been waiting?">
         Rusty works in Ennis and the towns around it: <Ph>{site.towns.value.slice(1, 6).join(", ")}</Ph> and more.

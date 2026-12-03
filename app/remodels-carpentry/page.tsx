@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { CtaBand } from "@/components/CtaBand";
+import { SubPageLinks } from "@/components/SubPageView";
+import { subPagesFor } from "@/lib/pages";
 import { PageHero } from "@/components/PageHero";
 import { PhTag } from "@/components/Placeholder";
 import { PhotoSlot } from "@/components/PhotoSlot";
@@ -71,6 +73,8 @@ export default function RemodelsPage() {
           </ol>
         </div>
       </section>
+
+      <SubPageLinks title="More on remodels and carpentry" pages={subPagesFor("remodels-carpentry")} />
 
       <CtaBand title="Thinking about a remodel?">
         Send Rusty a few photos of the room and what you have in mind. It&apos;s the quickest way to find out if

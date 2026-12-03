@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { CtaBand } from "@/components/CtaBand";
+import { SubPageLinks } from "@/components/SubPageView";
+import { subPagesFor } from "@/lib/pages";
 import { PageHero } from "@/components/PageHero";
 import { PhTag } from "@/components/Placeholder";
 import { SectionHeader } from "@/components/SectionHeader";
@@ -55,6 +57,8 @@ export default function RentalsPage() {
           </ul>
         </div>
       </section>
+
+      <SubPageLinks title="More for owners who live elsewhere" pages={subPagesFor("rentals-second-homes")} />
 
       <CtaBand title="Have a place in the valley that needs attention?">
         Text Rusty the address, a photo if you have one, and what needs doing. He&apos;ll let you know what he can do.
