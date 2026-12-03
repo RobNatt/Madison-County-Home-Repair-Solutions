@@ -14,7 +14,7 @@ export const site = {
   owner: "Rusty Wiseman",
   tagline: "Reliable. Dependable. Quick response.",
 
-  /** PLACEHOLDER: set NEXT_PUBLIC_SITE_URL once the domain is bought. */
+  /** Domain bought 12/2: madisoncountyhomerepairsolution.com (set via NEXT_PUBLIC_SITE_URL on Vercel). */
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.example.com",
 
   /** Rusty's number from his sign-up (Dec 2). Swap for the Lead Inbox number once it's bought. */
