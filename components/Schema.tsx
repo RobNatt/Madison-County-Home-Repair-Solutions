@@ -2,8 +2,8 @@ import { site } from "@/lib/site";
 
 /**
  * LocalBusiness (HomeAndConstructionBusiness) JSON-LD, rendered on every page from the root layout.
- * Deliberately has no aggregateRating, review, priceRange or opening hours: none are confirmed yet.
- * PLACEHOLDER values (phone, email, url, towns) flow in from lib/site.ts.
+ * Deliberately has no aggregateRating, review or priceRange, and no openingHours until Rusty
+ * confirms which days his 8am–7pm hours cover.
  */
 export function Schema() {
   const data = {
@@ -18,6 +18,7 @@ export function Schema() {
     founder: { "@type": "Person", name: site.owner },
     address: {
       "@type": "PostalAddress",
+      streetAddress: site.address.street,
       addressLocality: site.address.locality,
       addressRegion: site.address.region,
       postalCode: site.address.postalCode,
@@ -28,7 +29,7 @@ export function Schema() {
       name: `${town}, MT`,
     })),
     knowsAbout: ["Home repair", "Remodeling", "Carpentry", "Cabinetry", "Painting", "Drywall repair", "Flooring", "Tile"],
-    ...(site.logo.src ? { logo: `${site.url}${site.logo.src}` } : {}),
+    ...(site.logo.src ? { logo: `${site.url}/logo-mark.png`, image: `${site.url}/logo-wordmark.png` } : {}),
   };
 
   return (

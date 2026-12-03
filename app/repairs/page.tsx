@@ -3,7 +3,6 @@ import { CtaBand } from "@/components/CtaBand";
 import { SubPageLinks } from "@/components/SubPageView";
 import { subPagesFor } from "@/lib/pages";
 import { PageHero } from "@/components/PageHero";
-import { Ph, PhTag } from "@/components/Placeholder";
 import { PhotoSlot } from "@/components/PhotoSlot";
 import { SectionHeader } from "@/components/SectionHeader";
 import { photos } from "@/lib/photos";
@@ -46,9 +45,6 @@ export default function RepairsPage() {
             intro={
               <>
                 <p>Save them up for one visit if you like. A list of small fixes is a good reason to text.</p>
-                <p className="mt-4">
-                  <PhTag>List to confirm with Rusty</PhTag>
-                </p>
               </>
             }
           />
@@ -98,7 +94,7 @@ export default function RepairsPage() {
       <SubPageLinks title="More on repairs" pages={subPagesFor("repairs")} />
 
       <CtaBand title="Got a repair that's been waiting?">
-        Rusty works in Ennis and the towns around it: <Ph>{site.towns.value.slice(1, 6).join(", ")}</Ph> and more.
+        Rusty works in Ennis and the towns around it: {site.towns.value.slice(1, 6).join(", ")} and more.
         Send a photo and he&apos;ll tell you if it&apos;s a job he can take on.
       </CtaBand>
     </>

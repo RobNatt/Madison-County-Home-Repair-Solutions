@@ -3,7 +3,6 @@ import { CtaBand } from "@/components/CtaBand";
 import { SubPageLinks } from "@/components/SubPageView";
 import { subPagesFor } from "@/lib/pages";
 import { PageHero } from "@/components/PageHero";
-import { PhTag } from "@/components/Placeholder";
 import { PhotoSlot } from "@/components/PhotoSlot";
 import { SectionHeader } from "@/components/SectionHeader";
 import { photos } from "@/lib/photos";
@@ -38,7 +37,7 @@ export default function RemodelsPage() {
             <SectionHeader
               eyebrow="Remodels & carpentry"
               title="Bigger jobs, same person start to finish."
-              intro={<PhTag>List to confirm with Rusty</PhTag>}
+              
             />
           </div>
           <ul className="border-b border-line">

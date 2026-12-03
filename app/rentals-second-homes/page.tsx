@@ -4,7 +4,6 @@ import { CtaBand } from "@/components/CtaBand";
 import { SubPageLinks } from "@/components/SubPageView";
 import { subPagesFor } from "@/lib/pages";
 import { PageHero } from "@/components/PageHero";
-import { PhTag } from "@/components/Placeholder";
 import { SectionHeader } from "@/components/SectionHeader";
 import { site } from "@/lib/site";
 
@@ -45,7 +44,7 @@ export default function RentalsPage() {
           <SectionHeader
             eyebrow="What owners ask for"
             title="Repairs while you're away."
-            intro={<PhTag>Whole page to confirm with Rusty</PhTag>}
+            
           />
           <ul className="border-b border-line">
             {asks.map(([t, d]) => (

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import type { PhotoSlotData, Ratio } from "@/lib/photos";
+import { valleyPhotos, type PhotoSlotData, type Ratio } from "@/lib/photos";
 
 const ratioCls: Record<Ratio, string> = {
   "4/3": "aspect-[4/3]",
@@ -18,13 +18,32 @@ export function PhotoSlot({
   sizes = "(min-width: 1024px) 480px, 100vw",
   className = "",
   priority = false,
+  showEmpty = false,
 }: {
   photo: PhotoSlotData;
   sizes?: string;
   className?: string;
   priority?: boolean;
+  showEmpty?: boolean;
 }) {
   const ratio = ratioCls[photo.ratio];
+
+  // No job photo yet: show one of Rusty's own Madison Valley photos (picked by slot, so
+  // neighbouring pages vary) instead of an empty box. Pass `showEmpty` to see the labeled slot.
+  if (!photo.src && !showEmpty) {
+    const v = valleyPhotos[[...photo.number].reduce((n, c) => n + c.charCodeAt(0), 0) % valleyPhotos.length];
+    return (
+      <Image
+        src={v.src}
+        alt={v.alt}
+        width={1200}
+        height={photo.ratio === "4/5" ? 1500 : photo.ratio === "3/2" ? 800 : 900}
+        sizes={sizes}
+        priority={priority}
+        className={`${ratio} w-full rounded-md object-cover ${className}`}
+      />
+    );
+  }
 
   if (photo.src) {
     return (

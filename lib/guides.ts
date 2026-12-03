@@ -96,8 +96,8 @@ export const guides: Guide[] = [
     ],
     related: [
       ["/rentals-second-homes/second-home-maintenance", "Second-home maintenance"],
+      ["/rentals-second-homes/cabin-open-close", "Cabin opening & winterizing"],
       ["/repairs/doors", "Door repair"],
-      ["/repairs/punch-lists", "Punch lists & small jobs"],
     ],
   },
   {

@@ -16,12 +16,14 @@ export const metadata: Metadata = {
 };
 
 const basics: [string, ReactNode][] = [
-  ["Licensed & insured", <Ph key="lic">{site.license.value}</Ph>],
+  ["Licensed & insured", site.license.value ?? "Yes, in Montana"],
   ["Based in", "Ennis, Montana"],
-  ["Works", <Ph key="towns">About 40–50 miles around Ennis</Ph>],
+  ["Works", "Madison County, Big Sky, West Yellowstone and Bozeman"],
+  ["Hours", `Calls and texts ${site.hours}`],
   ["Billing", "Hourly. Ask Rusty for his rate."],
   ["Easiest way to reach him", "Text, with a photo of the job"],
-  ["Phone", <Ph key="phone">{site.phone.display}</Ph>],
+  ["Phone", site.phone.display],
+  ["Won't do", "Licensed plumbing, electrical or roofing work"],
 ];
 
 export default function AboutPage() {
@@ -50,6 +52,23 @@ export default function AboutPage() {
             </p>
             <p className="text-graphite">
               <Ph note="Placeholder bio">[Why he started Madison County Home Repair Solutions.]</Ph>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="pb-[72px] lg:pb-28">
+        <div className="mx-auto grid max-w-[1180px] gap-10 px-4 sm:px-6 lg:grid-cols-[minmax(0,4fr)_minmax(0,7fr)] lg:gap-16">
+          <SectionHeader eyebrow="Past work" title="From valley cabins to the Yellowstone Club." />
+          <div className="max-w-[65ch] space-y-5 text-graphite">
+            <p>
+              Rusty&apos;s work runs from small repairs in Ennis to homes at the Yellowstone Club near Big Sky, and a house
+              as far away as Cody, Wyoming.
+            </p>
+            <p>
+              Most of his jobs today are for second-home owners who can&apos;t be here to watch the work, so he&apos;s used
+              to sending photos and keeping people posted. He&apos;d like to do more for the folks who live in the valley
+              year-round too.
             </p>
           </div>
         </div>

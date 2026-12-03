@@ -29,8 +29,9 @@ export function Footer() {
             </a>
           </p>
           <p className="mt-6 text-base">
-            Licensed &amp; insured in Montana ·{" "}
-            <span className={site.license.placeholder ? "placeholder-mark" : ""}>{site.license.value}</span>
+            Licensed &amp; insured in Montana{site.license.value ? ` · ${site.license.value}` : ""}
+            <br />
+            Calls and texts {site.hours}
           </p>
         </div>
 
