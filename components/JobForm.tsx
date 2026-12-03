@@ -126,7 +126,7 @@ export function JobForm() {
         <label className="flex items-start gap-3">
           <input type="checkbox" name="sms_consent_service" value="yes" className="mt-1 size-5 shrink-0 accent-navy" />
           <span>
-            I agree to receive text messages from {site.owner} ({site.name}) about this job request, scheduling and
+            I agree to receive text messages from Russel &ldquo;Rusty&rdquo; Wiseman ({site.name}) about this job request, scheduling and
             follow-up at the number above. Message frequency varies. Msg &amp; data rates may apply. Reply HELP for help,
             STOP to opt out.
           </span>
@@ -134,7 +134,7 @@ export function JobForm() {
         <label className="flex items-start gap-3">
           <input type="checkbox" name="sms_consent_marketing" value="yes" className="mt-1 size-5 shrink-0 accent-navy" />
           <span>
-            I agree to receive occasional texts from {site.owner} ({site.name}) asking if I have more work, and asking
+            I agree to receive occasional texts from Russel &ldquo;Rusty&rdquo; Wiseman ({site.name}) asking if I have more work, and asking
             for a review. Message frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.
           </span>
         </label>
