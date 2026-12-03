@@ -61,7 +61,7 @@ export function Footer() {
       <div className="border-t border-navy-600">
         <div className="mx-auto flex max-w-[1180px] flex-wrap items-center justify-between gap-4 px-4 py-5 text-base sm:px-6">
           <p>
-            © {new Date().getFullYear()} {site.name}. Owner-operated by {site.owner}.
+            © {new Date().getFullYear()} {site.name}. Owner-operated by Russel &ldquo;Rusty&rdquo; Wiseman.
           </p>
           <p className="flex flex-wrap gap-x-5">
             <Link href="/privacy" className="inline-flex min-h-11 items-center underline underline-offset-4">Privacy Policy</Link>

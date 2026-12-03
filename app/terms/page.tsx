@@ -14,7 +14,7 @@ export default function TermsPage() {
     <LegalPage title="Terms" updated="December 3, 2026">
       <p>
         These terms cover your use of this website and the text messages you can receive from {site.name}, a business
-        owned and run by {site.owner} in Ennis, Montana.
+        owned and run by Russel &ldquo;Rusty&rdquo; Wiseman in Ennis, Montana.
       </p>
 
       <h2>Using this website</h2>

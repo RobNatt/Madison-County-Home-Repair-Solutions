@@ -13,7 +13,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage title="Privacy Policy" updated="December 3, 2026">
       <p>
-        {site.name} is a handyman business owned and run by {site.owner} in Ennis, Montana. This page explains what
+        {site.name} is a handyman business owned and run by Russel &ldquo;Rusty&rdquo; Wiseman in Ennis, Montana. This page explains what
         information we collect, how we use it, and the choices you have.
       </p>
 
