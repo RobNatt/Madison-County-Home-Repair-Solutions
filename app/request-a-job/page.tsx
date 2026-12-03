@@ -6,7 +6,7 @@ import { SectionHeader } from "@/components/SectionHeader";
 export const metadata: Metadata = {
   title: "Request a Job",
   description:
-    "Send Rusty Wiseman the details of a repair, remodel or carpentry job in Ennis or Madison County, MT, with photos. Or text or call him directly.",
+    "Send Rusty Wiseman the details of a repair, remodel or carpentry job in Ennis or Madison County, MT. Or text or call him directly, with photos.",
   alternates: { canonical: "/request-a-job" },
 };
 
@@ -14,7 +14,7 @@ export default function RequestAJobPage() {
   return (
     <>
       <PageHero eyebrow="Request a job · Ennis, MT" title="Tell Rusty about the job.">
-        <p>Texting is quickest. If you&apos;d rather fill in a form, use the one below and add a photo or two.</p>
+        <p>Texting is quickest. If you&apos;d rather fill in a form, use the one below, then text him a photo or two.</p>
       </PageHero>
 
       <section className="py-[72px] lg:py-28">
