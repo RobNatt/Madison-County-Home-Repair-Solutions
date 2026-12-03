@@ -2,8 +2,13 @@
  * Every photo position on the site, in one place.
  *
  * To fill a slot: save Rusty's photo to /public/photos/<file> and set `src` to "/photos/<file>".
- * Until then the slot renders as a clearly labeled box saying what to shoot and what to name it.
- * Real jobs only. No stock photos (design-system.md §6.3).
+ * Until then the slot shows an AI-generated stand-in from `aiStandIns` (below), if it has one.
+ *
+ * AI STAND-INS (added 3 Dec 2026, Rob's call, overriding the "no stock photos" rule in
+ * design-system.md §6.3 until Rusty sends job photos): no people, no logos, never captioned as
+ * Rusty's work, and every one carries a small "Illustration" label on the page. Alt text
+ * describes the scene, never "a job Rusty did". Replace each one with a real photo as it arrives
+ * (set `src` on the slot; the stand-in is then ignored).
  */
 export type Ratio = "4/3" | "3/2" | "4/5";
 
@@ -20,9 +25,46 @@ export type PhotoSlotData = {
   src: string | null;
   /** Alt text for the real photo: describe the job, e.g. "Rebuilt porch steps with new treads". */
   alt: string;
+  /** True when `src` is an AI-generated stand-in, not a real photo. Shows an "Illustration" label. */
+  generated?: boolean;
 };
 
-const slot = (d: Omit<PhotoSlotData, "src"> & { src?: string | null }): PhotoSlotData => ({ src: null, ...d });
+/** AI-generated stand-ins, keyed by the slot's real-photo filename. Files in /public/photos/ai. */
+const ai = (name: string, alt: string) => ({ src: `/photos/ai/${name}.jpg`, alt });
+export const aiStandIns: Record<string, { src: string; alt: string }> = {
+  "repairs-hero.jpg": ai("drywall-patch", "A patched drywall wall in a log cabin, with a drywall knife and mud pan on a drop cloth"),
+  "remodel-hero.jpg": ai("cabin-kitchen", "A rustic mountain-home kitchen with alder cabinets and a butcher block counter"),
+  "rusty-portrait.jpg": ai("carpentry-workbench", "A carpenter's workbench with hand planes, chisels and a framing square"),
+  "kitchen-1.jpg": ai("cabin-kitchen", "A rustic mountain-home kitchen with alder cabinets and a butcher block counter"),
+  "bathroom-1.jpg": ai("cabin-bathroom", "A cabin bathroom with a slate-look tile shower and a wood vanity"),
+  "finish-carpentry-1.jpg": ai("trim-casing", "Painted door casing and baseboard with tight mitered corners"),
+  "built-in-1.jpg": ai("mudroom-built-in", "A pine mudroom bench with shelves and coat hooks beside a window"),
+  "interior-painting-1.jpg": ai("painted-room", "A freshly painted living room with white walls and trim"),
+  "drywall-1.jpg": ai("drywall-patch", "A patched drywall wall in a log cabin, with a drywall knife and mud pan on a drop cloth"),
+  "second-home-1.jpg": ai("cabin-winter", "A log cabin with light snow and mountains behind"),
+  "rental-repair-1.jpg": ai("rehung-door", "An interior wood door hung in a cabin hallway, with a drill and level on the floor"),
+  "room-conversion-1.jpg": ai("painted-room", "A freshly painted living room with white walls and trim"),
+  "cabinets-1.jpg": ai("cabin-kitchen", "A rustic mountain-home kitchen with alder cabinets and a butcher block counter"),
+  "flooring-1.jpg": ai("plank-floor", "A wide-plank hardwood floor in an empty room, with a pull bar and mallet"),
+  "tile-1.jpg": ai("cabin-bathroom", "A cabin bathroom with a slate-look tile shower and a wood vanity"),
+  "door-1.jpg": ai("rehung-door", "An interior wood door hung in a cabin hallway, with a drill and level on the floor"),
+  "punch-list-1.jpg": ai("trim-casing", "Painted door casing and baseboard with tight mitered corners"),
+  "manager-1.jpg": ai("stained-siding", "A ranch house with stained wood siding, cottonwoods and mountains behind"),
+  "exterior-1.jpg": ai("stained-siding", "A ranch house with stained wood siding, cottonwoods and mountains behind"),
+  "deck-1.jpg": ai("cedar-deck", "A cedar deck with railing on the back of a rural house, hills and mountains behind"),
+  "leak-repair-1.jpg": ai("drywall-patch", "A patched drywall wall in a log cabin, with a drywall knife and mud pan on a drop cloth"),
+  "cabin-season-1.jpg": ai("cabin-winter", "A log cabin with light snow and mountains behind"),
+  "log-home-1.jpg": ai("cabin-winter", "A log cabin with light snow and mountains behind"),
+};
+
+/** Fill an empty slot with its AI stand-in, if there is one. A real `src` always wins. */
+export const withStandIn = (d: PhotoSlotData): PhotoSlotData => {
+  if (d.src) return d;
+  const s = aiStandIns[d.file];
+  return s ? { ...d, src: s.src, alt: s.alt, generated: true } : d;
+};
+
+const slot = (d: Omit<PhotoSlotData, "src"> & { src?: string | null }): PhotoSlotData => withStandIn({ src: null, ...d });
 
 export const photos = {
   repairsHero: slot({

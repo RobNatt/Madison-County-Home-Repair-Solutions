@@ -8,7 +8,7 @@
  *
  * Plan: https://claude.ai/artifact/SCv4iqymvjS2ptdM41z2aY
  */
-import type { PhotoSlotData } from "./photos";
+import { withStandIn, type PhotoSlotData } from "./photos";
 
 export type Hub = "repairs" | "remodels-carpentry" | "rentals-second-homes";
 
@@ -47,15 +47,8 @@ export type SubPage = {
   ctaText: string;
 };
 
-const photo = (number: string, title: string, shoot: string, file: string): PhotoSlotData => ({
-  number,
-  title,
-  shoot,
-  file,
-  ratio: "4/3",
-  src: null,
-  alt: "",
-});
+const photo = (number: string, title: string, shoot: string, file: string): PhotoSlotData =>
+  withStandIn({ number, title, shoot, file, ratio: "4/3", src: null, alt: "" });
 
 export const subPages: SubPage[] = [
   {
