@@ -25,7 +25,7 @@ export const site = {
   },
 
   /** From Rusty's business card. */
-  email: { value: "madisonvalleyview@gmail.com", placeholder: false },
+  email: { value: "yellowstonebuilders@yahoo.com", placeholder: false }, // Confirmed by Rusty 12/3 (the card's Gmail bounces)
 
   /**
    * Montana contractor registration number. Rusty's card says "Licensed + Insured"; he didn't
