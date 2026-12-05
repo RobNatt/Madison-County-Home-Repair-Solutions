@@ -129,3 +129,11 @@ export const nav: NavItem[] = [
     : []),
   { href: "/about", label: "About" },
 ];
+
+/**
+ * Page title that fits Google's ~60-character display: adds " | Madison County Home Repair"
+ * when there's room, otherwise uses the page title on its own (Google shows the site name separately).
+ */
+export function fitTitle(title: string): string | { absolute: string } {
+  return title.length + 3 + site.shortName.length <= 60 ? title : { absolute: title };
+}

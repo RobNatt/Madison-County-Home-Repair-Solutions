@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SubPageView } from "@/components/SubPageView";
 import { findSubPage, subPagesFor, type Hub } from "@/lib/pages";
-import { site } from "@/lib/site";
+import { site, fitTitle } from "@/lib/site";
 
 const HUB: Hub = "remodels-carpentry";
 
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const page = findSubPage(HUB, slug);
   if (!page) return {};
   return {
-    title: page.metaTitle,
+    title: fitTitle(page.metaTitle),
     description: page.metaDescription,
     alternates: { canonical: `/${HUB}/${page.slug}` },
     ...(page.hub === "rentals-second-homes" && !site.features.rentals ? { robots: { index: false } } : {}),

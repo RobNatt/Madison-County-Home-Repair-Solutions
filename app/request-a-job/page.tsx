@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import { JobForm } from "@/components/JobForm";
 import { PageHero } from "@/components/PageHero";
 import { SectionHeader } from "@/components/SectionHeader";
+import { fitTitle } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Request a Job",
+  title: fitTitle("Request a Job"),
   description:
     "Send Rusty Wiseman the details of a repair, remodel or carpentry job in Ennis or Madison County, MT. Or text or call him directly, with photos.",
   alternates: { canonical: "/request-a-job" },

@@ -15,7 +15,7 @@ import { site, smsHref } from "@/lib/site";
 export const metadata: Metadata = {
   title: { absolute: `Handyman in Ennis, MT | ${site.name}` },
   description:
-    "Handyman in Ennis, MT. Rusty Wiseman handles repairs, remodels, carpentry, cabinetry, paint, drywall, flooring and tile across the Madison Valley. Text or call to get on the list.",
+    "Handyman in Ennis, MT. Rusty Wiseman does repairs, remodels, carpentry, cabinets, paint, drywall, flooring and tile across the Madison Valley.",
   alternates: { canonical: "/" },
 };
 

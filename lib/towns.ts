@@ -35,7 +35,7 @@ export const townPages: Town[] = [
     covers: ["Virginia City", "Nevada City"],
     metaTitle: "Handyman in Virginia City & Nevada City, MT",
     metaDescription:
-      "Handyman and carpenter for Virginia City and Nevada City, MT: repairs and carpentry for old homes, cabins and rentals in Alder Gulch. Text Rusty Wiseman from Ennis.",
+      "Handyman and carpenter for Virginia City and Nevada City, MT: repairs and carpentry for old homes, cabins and rentals in Alder Gulch. Text Rusty.",
     eyebrow: "Virginia City & Nevada City, MT",
     h1: "Repairs and carpentry for Virginia City's old houses.",
     intro:
@@ -203,7 +203,7 @@ export const townPages: Town[] = [
     covers: ["Sheridan"],
     metaTitle: "Handyman in Sheridan, MT (Ruby Valley)",
     metaDescription:
-      "Handyman and carpenter for Sheridan, MT and the Ruby Valley: repairs, remodels, cabinets, flooring and paint for town homes and ranch houses. Text Rusty Wiseman.",
+      "Handyman and carpenter for Sheridan, MT and the Ruby Valley: repairs, remodels, cabinets, flooring and paint for town homes and ranch houses. Text Rusty.",
     eyebrow: "Sheridan, MT · Ruby Valley",
     h1: "Handyman work in Sheridan and the Ruby Valley.",
     intro:
@@ -245,7 +245,7 @@ export const townPages: Town[] = [
     covers: ["Twin Bridges"],
     metaTitle: "Handyman in Twin Bridges, MT",
     metaDescription:
-      "Handyman and carpenter for Twin Bridges, MT, where the Ruby, Beaverhead and Big Hole meet: repairs, remodels, decks and fishing-cabin upkeep. Text Rusty Wiseman.",
+      "Handyman and carpenter for Twin Bridges, MT, where the Ruby, Beaverhead and Big Hole meet: repairs, remodels, decks and fishing-cabin upkeep. Text Rusty.",
     eyebrow: "Twin Bridges, MT",
     h1: "Repairs and remodels in Twin Bridges.",
     intro:
@@ -329,7 +329,7 @@ export const townPages: Town[] = [
     covers: ["Big Sky"],
     metaTitle: "Handyman & Carpenter in Big Sky, MT",
     metaDescription:
-      "Handyman and carpenter for Big Sky, MT homes and second homes, including work at the Yellowstone Club: finish carpentry, repairs, paint and seasonal upkeep. Text Rusty.",
+      "Handyman and carpenter for Big Sky, MT homes, including work at the Yellowstone Club: finish carpentry, repairs, paint and seasonal upkeep. Text Rusty.",
     eyebrow: "Big Sky, MT",
     h1: "Carpentry and repairs for Big Sky homes.",
     intro:

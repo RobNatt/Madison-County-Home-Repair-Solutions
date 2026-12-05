@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LegalPage } from "@/components/LegalPage";
-import { site } from "@/lib/site";
+import { site, fitTitle } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Terms and Text Message Terms",
+  title: fitTitle("Terms and Text Message Terms"),
   description: `Terms for using the ${site.name} website and receiving text messages from ${site.owner}.`,
   alternates: { canonical: "/terms" },
 };

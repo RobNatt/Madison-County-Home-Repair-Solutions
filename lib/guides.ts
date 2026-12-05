@@ -105,7 +105,7 @@ export const guides: Guide[] = [
     title: "What affects the cost of handyman work in rural Montana",
     metaTitle: "What Affects Handyman Costs in Rural Montana",
     metaDescription:
-      "Why handyman and carpentry costs vary in rural Montana, and simple ways to keep a job's cost down: batching small jobs, sending photos first and planning materials.",
+      "Why handyman and carpentry costs vary in rural Montana, and simple ways to keep a job's cost down: batch small jobs, send photos first, plan materials.",
     updated: "2026-12-03",
     summary: "The things that make a job cost more or less, and how to keep it down.",
     intro:
@@ -168,7 +168,7 @@ export const guides: Guide[] = [
     title: "Hiring a contractor in the Madison Valley when you live out of state",
     metaTitle: "Hiring a Contractor in Montana When You Live Out of State",
     metaDescription:
-      "How out-of-state owners of cabins and second homes in the Madison Valley can hire and work with a local contractor: checks to make, access, photos and clear lists.",
+      "How out-of-state owners of Madison Valley cabins and second homes can hire and work with a local contractor: checks to make, access, photos and clear lists.",
     updated: "2026-12-03",
     summary: "How to hire, brief and keep track of local help when you can't be there.",
     intro:

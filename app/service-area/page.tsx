@@ -3,12 +3,12 @@ import Link from "next/link";
 import { CtaBand } from "@/components/CtaBand";
 import { PageHero } from "@/components/PageHero";
 import { SectionHeader } from "@/components/SectionHeader";
-import { site } from "@/lib/site";
+import { site, fitTitle } from "@/lib/site";
 import { townHref } from "@/lib/towns";
 
 // Target: "handyman Madison County MT"
 export const metadata: Metadata = {
-  title: "Service Area: Ennis & Madison County, MT",
+  title: fitTitle("Service Area: Ennis & Madison County, MT"),
   description:
     "Towns Rusty Wiseman works in from Ennis, MT: the Madison Valley, Virginia City, the Ruby Valley, the north end of Madison County and Big Sky.",
   alternates: { canonical: "/service-area" },

@@ -7,13 +7,13 @@ import { PhotoSlot } from "@/components/PhotoSlot";
 import { SectionHeader } from "@/components/SectionHeader";
 import { photos } from "@/lib/photos";
 import { repairExamples } from "@/lib/services";
-import { site, smsHref } from "@/lib/site";
+import { site, smsHref, fitTitle } from "@/lib/site";
 
 // Target keyword: "home repair Ennis MT"
 export const metadata: Metadata = {
-  title: "Home Repair in Ennis, MT",
+  title: fitTitle("Home Repair in Ennis, MT"),
   description:
-    "Home repair in Ennis, MT and the Madison Valley: drywall, paint, doors, trim, flooring, tile and the punch list you've been putting off. Text Rusty a photo of the job.",
+    "Home repair in Ennis, MT: drywall, paint, doors, trim, flooring, tile and the punch list you've been putting off. Text Rusty a photo of the job.",
   alternates: { canonical: "/repairs" },
 };
 

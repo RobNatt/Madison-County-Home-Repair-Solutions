@@ -6,10 +6,10 @@ import { Ph, PhTag } from "@/components/Placeholder";
 import { PhotoSlot } from "@/components/PhotoSlot";
 import { SectionHeader } from "@/components/SectionHeader";
 import { photos } from "@/lib/photos";
-import { site } from "@/lib/site";
+import { site, fitTitle } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About Rusty Wiseman",
+  title: fitTitle("About Rusty Wiseman"),
   description:
     "Rusty Wiseman runs Madison County Home Repair Solutions in Ennis, Montana: a licensed and insured handyman and natural carpenter working the Madison Valley.",
   alternates: { canonical: "/about" },

@@ -6,9 +6,10 @@ import { PageHero } from "@/components/PageHero";
 import { PhTag } from "@/components/Placeholder";
 import { SectionHeader } from "@/components/SectionHeader";
 import type { Faq } from "@/lib/pages";
+import { fitTitle } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Questions About Handyman Work in Ennis, MT",
+  title: fitTitle("Questions About Handyman Work in Ennis, MT"),
   description:
     "Answers to common questions about hiring Rusty Wiseman for home repairs, remodels and carpentry in Ennis and Madison County, MT.",
   alternates: { canonical: "/faq" },

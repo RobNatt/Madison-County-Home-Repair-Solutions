@@ -6,7 +6,7 @@ import { FaqList } from "@/components/FaqList";
 import { PageHero } from "@/components/PageHero";
 import { PhotoSlot } from "@/components/PhotoSlot";
 import { SectionHeader } from "@/components/SectionHeader";
-import { site } from "@/lib/site";
+import { site, fitTitle } from "@/lib/site";
 import { findTown, townPages } from "@/lib/towns";
 
 export const dynamicParams = false;
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const t = findTown(slug);
   if (!t) return {};
   return {
-    title: t.metaTitle,
+    title: fitTitle(t.metaTitle),
     description: t.metaDescription,
     alternates: { canonical: `/service-area/${t.slug}` },
   };

@@ -3,9 +3,10 @@ import Link from "next/link";
 import { CtaBand } from "@/components/CtaBand";
 import { PageHero } from "@/components/PageHero";
 import { guides } from "@/lib/guides";
+import { fitTitle } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Guides for Madison Valley Homeowners",
+  title: fitTitle("Guides for Madison Valley Homeowners"),
   description:
     "Plain-English guides for homeowners and out-of-town owners around Ennis, MT: winterizing, costs, hiring help from afar and more.",
   alternates: { canonical: "/guides" },

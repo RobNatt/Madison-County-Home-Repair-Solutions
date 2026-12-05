@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LegalPage } from "@/components/LegalPage";
-import { site } from "@/lib/site";
+import { site, fitTitle } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy",
+  title: fitTitle("Privacy Policy"),
   description: `How ${site.name} collects and uses the information you share, including text messages.`,
   alternates: { canonical: "/privacy" },
 };

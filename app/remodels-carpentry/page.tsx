@@ -7,13 +7,13 @@ import { PhotoSlot } from "@/components/PhotoSlot";
 import { SectionHeader } from "@/components/SectionHeader";
 import { photos } from "@/lib/photos";
 import { remodelExamples } from "@/lib/services";
-import { site } from "@/lib/site";
+import { site, fitTitle } from "@/lib/site";
 
 // Target keyword: "remodeling contractor Ennis MT"
 export const metadata: Metadata = {
-  title: "Remodeling Contractor in Ennis, MT",
+  title: fitTitle("Remodeling Contractor in Ennis, MT"),
   description:
-    "Remodeling contractor and carpenter in Ennis, MT. Kitchen and bath updates, cabinetry, finish carpentry, flooring and tile by Rusty Wiseman, licensed and insured.",
+    "Remodeling contractor in Ennis, MT. Kitchen and bath updates, cabinetry, finish carpentry, flooring and tile by Rusty Wiseman, licensed and insured.",
   alternates: { canonical: "/remodels-carpentry" },
 };
 

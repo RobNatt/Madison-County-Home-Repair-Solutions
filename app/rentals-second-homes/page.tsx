@@ -5,7 +5,7 @@ import { SubPageLinks } from "@/components/SubPageView";
 import { subPagesFor } from "@/lib/pages";
 import { PageHero } from "@/components/PageHero";
 import { SectionHeader } from "@/components/SectionHeader";
-import { site } from "@/lib/site";
+import { site, fitTitle } from "@/lib/site";
 
 /**
  * Optional page. Turn it off with site.features.rentals = false in lib/site.ts:
@@ -13,7 +13,7 @@ import { site } from "@/lib/site";
  */
 export const metadata: Metadata = site.features.rentals
   ? {
-      title: "Rentals & Second Homes in the Madison Valley",
+      title: fitTitle("Rentals & Second Homes in the Madison Valley"),
       description:
         "Repairs and upkeep for cabins, vacation rentals and second homes around Ennis, MT, for owners who aren't always in the valley.",
       alternates: { canonical: "/rentals-second-homes" },

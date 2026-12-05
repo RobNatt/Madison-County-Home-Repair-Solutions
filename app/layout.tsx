@@ -23,10 +23,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
     default: `Handyman in Ennis, MT | ${site.name}`,
-    template: `%s | ${site.name}`,
+    template: `%s | ${site.shortName}`,
   },
   description:
-    "Rusty Wiseman is a licensed and insured handyman and carpenter in Ennis, Montana. Repairs, remodels, carpentry, cabinetry, paint, drywall, flooring and tile around the Madison Valley.",
+    "Rusty Wiseman is a licensed and insured handyman and carpenter in Ennis, Montana: repairs, remodels, carpentry, paint, drywall, flooring and tile.",
   openGraph: { siteName: site.name, locale: "en_US", type: "website" },
   formatDetection: { telephone: true },
   // Keep search engines out until every placeholder (phone, towns, etc.) is confirmed.

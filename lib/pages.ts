@@ -779,7 +779,7 @@ export const subPages: SubPage[] = [
     card: "Siding, trim, decks and doors, painted or stained before the weather gets to the wood.",
     metaTitle: "Exterior Painting & Staining in Ennis, MT",
     metaDescription:
-      "Exterior painting and staining in Ennis and the Madison Valley: siding, trim, doors, decks and railings, with the rotten boards replaced first. Text Rusty photos.",
+      "Exterior painting and staining in Ennis and the Madison Valley: siding, trim, doors, decks and railings, with the rotten boards replaced first.",
     eyebrow: "Exterior painting & staining · Ennis, MT",
     h1: "Paint and stain that stands up to valley sun and snow.",
     intro:

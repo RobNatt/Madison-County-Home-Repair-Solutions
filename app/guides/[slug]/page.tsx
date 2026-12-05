@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { CtaBand } from "@/components/CtaBand";
 import { FaqList } from "@/components/FaqList";
 import { findGuide, guides } from "@/lib/guides";
-import { site } from "@/lib/site";
+import { site, fitTitle } from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const g = findGuide(slug);
   if (!g) return {};
   return {
-    title: g.metaTitle,
+    title: fitTitle(g.metaTitle),
     description: g.metaDescription,
     alternates: { canonical: `/guides/${g.slug}` },
     openGraph: { type: "article", title: g.metaTitle, description: g.metaDescription },
