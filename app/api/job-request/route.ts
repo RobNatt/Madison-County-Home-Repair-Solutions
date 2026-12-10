@@ -37,8 +37,9 @@ export async function POST(req: Request) {
     ...payload,
     first_name: first,
     last_name: rest.join(" "),
-    sms_consent_service: data.get("sms_consent_service") === "yes" ? "yes" : "no",
-    sms_consent_marketing: data.get("sms_consent_marketing") === "yes" ? "yes" : "no",
+    // The form states that sending it consents to texts (one-line notice, no checkboxes), so every submission consents.
+    sms_consent_service: "yes",
+    sms_consent_marketing: "yes",
     source: "Website job form",
     submitted_at: new Date().toISOString(),
   };

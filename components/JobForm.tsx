@@ -122,29 +122,12 @@ export function JobForm() {
       <p className="mt-5 text-base text-graphite">
         Got photos? Text them to Rusty after you send this.
       </p>
-      <div className="mt-4 space-y-3 text-sm text-graphite">
-        <label className="flex items-start gap-3">
-          <input type="checkbox" name="sms_consent_service" value="yes" className="mt-1 size-5 shrink-0 accent-navy" />
-          <span>
-            I agree to receive transactional text messages from Russel &ldquo;Rusty&rdquo; Wiseman ({site.name}) about this job request,
-            scheduling and follow-up at the number above. Message frequency varies. Msg &amp; data rates may apply. Reply HELP for help,
-            STOP to opt out.
-          </span>
-        </label>
-        <label className="flex items-start gap-3">
-          <input type="checkbox" name="sms_consent_marketing" value="yes" className="mt-1 size-5 shrink-0 accent-navy" />
-          <span>
-            I agree to receive occasional promotional text messages from Russel &ldquo;Rusty&rdquo; Wiseman ({site.name}) asking if I have more
-            work, and asking for a review. Message frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.
-          </span>
-        </label>
-        <p>
-          Both boxes are optional. You don&apos;t have to agree to texts to send a job request; Rusty will call you
-          instead. See our <Link href="/privacy" className="underline">Privacy Policy</Link> and{" "}
-          <Link href="/terms" className="underline">Terms</Link>. We never share your number or text consent with
-          anyone.
-        </p>
-      </div>
+      <p className="mt-4 text-sm text-graphite">
+        By sending this, you agree to get texts from Rusty about your job, plus the occasional check-in or review
+        request. Msg &amp; data rates may apply. Reply STOP to opt out. See our{" "}
+        <Link href="/privacy" className="underline">Privacy Policy</Link> and{" "}
+        <Link href="/terms" className="underline">Terms</Link>.
+      </p>
 
       {/* Navy, not gold: gold is reserved for the main "Text Rusty" action (design-system.md §6.7) */}
       <button
