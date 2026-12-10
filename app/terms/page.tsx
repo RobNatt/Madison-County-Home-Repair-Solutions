@@ -27,7 +27,7 @@ export default function TermsPage() {
       <h2>Text message terms</h2>
       <ul>
         <li>
-          <strong>Program:</strong> {site.name} customer texts. When you send the job form and agree to receive texts, or
+          <strong>Program:</strong> {site.name} customer texts. When you send the job form (sending it means you agree to texts), or
           give your number to {site.owner} and agree to texts, you may receive messages about your job request,
           scheduling, follow-up after a job, review requests, and occasional messages asking if you have more work.
         </li>
@@ -48,7 +48,7 @@ export default function TermsPage() {
           <strong>Age:</strong> you must be 18 or older to sign up for text messages.
         </li>
         <li>Carriers are not liable for delayed or undelivered messages.</li>
-        <li>Agreeing to texts is not a condition of hiring {site.owner}.</li>
+        <li>If you'd rather not get texts, call {site.phone.display} instead of using the form, or reply STOP at any time.</li>
         <li>
           Your information is handled as described in our <Link href="/privacy">Privacy Policy</Link>. We never share
           your mobile number or text opt-in with third parties for their marketing.
