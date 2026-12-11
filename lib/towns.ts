@@ -201,17 +201,18 @@ export const townPages: Town[] = [
     slug: "sheridan",
     name: "Sheridan",
     covers: ["Sheridan"],
-    metaTitle: "Handyman in Sheridan, MT (Ruby Valley)",
+    metaTitle: "Handyman in Sheridan, MT: Ruby Valley Repairs",
     metaDescription:
-      "Handyman and carpenter for Sheridan, MT and the Ruby Valley: repairs, remodels, cabinets, flooring and paint for town homes and ranch houses. Text Rusty.",
-    eyebrow: "Sheridan, MT · Ruby Valley",
-    h1: "Handyman work in Sheridan and the Ruby Valley.",
+      "Handyman and carpenter for Sheridan, Montana and the Ruby Valley in Madison County: repairs, cabinets, floors, paint, decks and punch lists. Text Rusty.",
+    eyebrow: "Sheridan, Madison County, Montana · Ruby Valley",
+    h1: "Handyman and carpenter for Sheridan and the Ruby Valley.",
     intro:
-      "Sheridan is the Ruby Valley's main town, with the Tobacco Roots on one side and the Ruby Range on the other. Rusty comes over from Ennis for jobs here. Text him photos and he'll tell you if it's one he can take on.",
+      "Rusty Wiseman is a handyman and carpenter based in Ennis who takes jobs in Sheridan, Montana and around the Ruby Valley, in the same Madison County. He has done jobs here before. Sheridan sits between the Tobacco Roots and the Ruby Range. Text Rusty photos of the job and he'll tell you if it's one he can take on.",
     placeTitle: "Town homes and ranch houses",
     place: [
       "In Sheridan you'll find older homes on the town streets and ranch houses out in the valley. Plenty have been added on to over the years, which is where floors, rooflines and trim stop lining up.",
       "It's a fair drive from Ennis, so the best jobs to send are the ones that can be done in a visit or two: a list of repairs, a room to paint, a floor or a set of cabinets.",
+      "Rusty has been a carpenter for more than 40 years, much of it on big custom homes, and has lived in the Madison Valley for 35. These days he's glad to take the small jobs most contractors won't drive out for, and he does the work himself. Billing is by the hour, so a well-planned list gets the most out of each trip over to the Ruby Valley.",
     ],
     jobsTitle: "Jobs Rusty takes on in Sheridan",
     jobs: [
@@ -220,21 +221,41 @@ export const townPages: Town[] = [
       "Interior painting and drywall",
       "Bathroom updates",
       "Doors and trim",
+      "Decks, porches and railings",
+      "Exterior painting and staining",
+      "Small fixes like a ceiling fan swap or a leaky faucet",
       "Punch lists before a sale",
     ],
     faqs: [
       {
         q: "Does Rusty work in Sheridan?",
-        a: "Yes. Sheridan and the rest of the Ruby Valley are part of his area. Text the job and address.",
+        a: "Yes. Sheridan and the rest of the Ruby Valley are part of his area, and he has done jobs here. Text the job and address.",
       },
       {
         q: "How do I make the most of a visit?",
         a: "Save up a list. One visit for several jobs beats several visits for one each.",
       },
+      {
+        q: "How is a job in Sheridan billed?",
+        a: "By the hour, the same as in Ennis. Ask Rusty for his hourly rate when you text.",
+      },
+      {
+        q: "What should I send in my first text?",
+        a: "A photo of the problem, one from a few steps back, your address in or around Sheridan, and how soon you need it done.",
+      },
+      {
+        q: "Do you do plumbing or electrical work?",
+        a: "Small fixes, yes, like swapping a ceiling fan or fixing a leaky faucet. Rusty isn't a licensed plumber or electrician, so bigger work in those trades goes to someone who is. He'll say which is which before any work starts.",
+      },
+      {
+        q: "When can I reach Rusty?",
+        a: "Calls and texts 8am to 7pm, 7 days a week. Texting with a photo is the easiest way.",
+      },
     ],
     related: [
       ["/remodels-carpentry/cabinets", "Cabinets"],
       ["/repairs/flooring", "Flooring installation & repair"],
+      ["/repairs/interior-painting", "Interior painting"],
       ["/repairs/punch-lists", "Punch lists & small jobs"],
     ],
     nearby: ["alder-laurin", "twin-bridges", "virginia-city"],

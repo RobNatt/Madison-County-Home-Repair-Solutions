@@ -31,7 +31,7 @@ const faqs: Faq[] = [
   },
   {
     q: "Which towns do you work in?",
-    a: "Ennis and towns across Madison County. The service area page lists them. If yours isn't there, text anyway.",
+    a: "Ennis and towns across Madison County, Montana, from Cameron and Virginia City to Sheridan, Twin Bridges, Harrison and Norris, plus Big Sky. The service area page lists them all. If yours isn't there, text anyway.",
   },
   {
     q: "I don't live here full-time. Can you still help?",

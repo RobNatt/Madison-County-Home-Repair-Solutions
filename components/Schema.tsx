@@ -10,6 +10,8 @@ export function Schema() {
     "@type": "HomeAndConstructionBusiness",
     "@id": `${site.url}/#business`,
     name: site.name,
+    alternateName: site.shortName,
+    description: `Handyman and carpenter in Ennis, Madison County, Montana. ${site.owner} does home repairs, remodels and carpentry across Madison County, Montana, including Ennis, Virginia City, Sheridan and Twin Bridges, and over to Big Sky.`,
     url: site.url,
     telephone: site.phone.e164,
     email: site.email.value,
@@ -23,10 +25,19 @@ export function Schema() {
       postalCode: site.address.postalCode,
       addressCountry: site.address.country,
     },
-    areaServed: site.towns.value.map((town) => ({
-      "@type": "City",
-      name: `${town}, MT`,
-    })),
+    // Spell out "Madison County, Montana": AI answers confused it with Madison Counties in other states (Dec 2026 test).
+    areaServed: [
+      {
+        "@type": "AdministrativeArea",
+        name: "Madison County, Montana",
+        containedInPlace: { "@type": "State", name: "Montana" },
+      },
+      ...site.towns.value.map((town) => ({
+        "@type": "City",
+        name: `${town}, Montana`,
+        containedInPlace: { "@type": "State", name: "Montana" },
+      })),
+    ],
     openingHoursSpecification: {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],

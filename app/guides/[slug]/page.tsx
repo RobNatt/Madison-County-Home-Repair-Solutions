@@ -77,6 +77,12 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <p className="mt-3 text-base text-graphite">
           Updated <time dateTime={g.updated}>{fmt(g.updated)}</time> · {site.name}
         </p>
+        {g.answer && (
+          <div className="mt-6 rounded-md border-l-4 border-gold bg-card p-5">
+            <p className="text-label text-gold-deep">The short answer</p>
+            <p className="mt-2 text-lg text-navy">{g.answer}</p>
+          </div>
+        )}
         <p className="mt-6 text-lg text-graphite">{g.intro}</p>
 
         {g.sections.map((s) => (

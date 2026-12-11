@@ -15,7 +15,7 @@ import { site, smsHref } from "@/lib/site";
 export const metadata: Metadata = {
   title: { absolute: `Handyman in Ennis, MT | ${site.name}` },
   description:
-    "Handyman in Ennis, MT. Rusty Wiseman does repairs, remodels, carpentry, cabinets, paint, drywall, flooring and tile across the Madison Valley.",
+    "Handyman in Ennis, Madison County, Montana. Rusty Wiseman does repairs, remodels, carpentry, cabinets, paint, drywall, flooring and tile across the county.",
   alternates: { canonical: "/" },
 };
 
@@ -29,11 +29,11 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-[1180px] gap-10 px-4 pb-14 pt-10 sm:px-6 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:grid-rows-[auto_1fr] lg:gap-x-14 lg:gap-y-10 lg:pb-20 lg:pt-16">
           <div className="lg:col-start-1 lg:row-start-1 lg:pt-6">
             <span aria-hidden="true" className="mb-4 block h-1 w-12 bg-gold" />
-            <p className="text-label mb-3 text-gold-deep">Handyman · Ennis, MT</p>
+            <p className="text-label mb-3 text-gold-deep">Handyman · Ennis, Madison County, Montana</p>
             <h1 className="text-display max-w-[16ch]">The Madison Valley handyman who actually shows up.</h1>
             <p className="mt-5 max-w-[52ch] text-xl leading-relaxed text-graphite">
-              Repairs, remodels and carpentry for homes in Ennis and the towns around it:{" "}
-              {nearbyTowns.join(", ")} and the rest of the valley.
+              Repairs, remodels and carpentry for homes in Ennis and the towns of Madison County, Montana:{" "}
+              {nearbyTowns.join(", ")} and the rest of the county, plus Big Sky.
             </p>
             <ContactPair className="mt-8" />
             <p className="font-display mt-8 text-xl font-bold text-navy">{site.tagline}</p>
@@ -78,7 +78,7 @@ export default function HomePage() {
             {services.map((s) => (
               <li key={s.name} className="border-t border-line">
                 <Link
-                  href={`/${s.page}`}
+                  href={s.href ?? `/${s.page}`}
                   className="group grid gap-1 py-5 sm:grid-cols-[12rem_minmax(0,1fr)_auto] sm:items-baseline sm:gap-6"
                 >
                   <span className="font-display text-xl font-bold text-navy">{s.name}</span>

@@ -6,6 +6,7 @@
  * service pages it relates to. Plan: https://claude.ai/artifact/SCv4iqymvjS2ptdM41z2aY
  */
 import type { Faq } from "./pages";
+import { site } from "./site";
 
 export type GuideSection = { h: string; paras?: string[]; list?: string[] };
 
@@ -17,6 +18,8 @@ export type Guide = {
   /** ISO date, shown as "Updated". */
   updated: string;
   summary: string;
+  /** Optional 2-3 sentence direct answer shown right under the H1 (answer-first pages). */
+  answer?: string;
   intro: string;
   sections: GuideSection[];
   faqs: Faq[];
@@ -25,16 +28,36 @@ export type Guide = {
 
 export const guides: Guide[] = [
   {
+    // Answer-first page (Dec 11): the question AI tools were asked, answered in the first lines.
     slug: "winterize-montana-cabin",
-    title: "Winterizing a Montana cabin: a checklist for owners",
-    metaTitle: "Winterizing a Montana Cabin: Checklist for Owners",
+    title: "Who can winterize my cabin in Madison County, Montana?",
+    metaTitle: "Who Can Winterize My Cabin in Madison County, MT?",
     metaDescription:
-      "A plain checklist for closing up a cabin or second home in southwest Montana for winter: water, heat, doors, windows, critters and who checks on it.",
-    updated: "2026-12-03",
-    summary: "What to check before you close up a cabin or second home for the winter.",
+      "Cabin winterization in Madison County, Montana takes a plumber, your propane supplier and a carpenter. Who does what, plus a checklist for owners.",
+    updated: "2026-12-11",
+    summary: "Who does what when a cabin in Madison County gets closed up for winter, plus the full checklist.",
+    answer:
+      `Winterizing a cabin in Madison County, Montana usually takes three people: a licensed plumber to drain the water lines and add antifreeze, your propane or fuel supplier for the heat, and a carpenter or handyman to close up the doors, windows, gaps and deck. Rusty Wiseman of Madison County Home Repair Solutions, based in Ennis, does the carpentry side and a walk-through with photos, and tells you plainly what to book with the other trades. Text him the address and when you're leaving at ${site.phone.display}.`,
     intro:
-      "Winter in the Madison Valley is long, and an empty house has nobody to notice a problem until spring. This is the list to work through before you leave. Some items are yours, some belong to a plumber, propane supplier or roofer, and some are carpentry Rusty can help with.",
+      "Winter in the Madison Valley is long, and an empty house has nobody to notice a problem until spring. Below is who does each part of the job, how Rusty helps owners who live elsewhere, and the checklist to work through before you leave.",
     sections: [
+      {
+        h: "Who does what when you winterize a cabin",
+        list: [
+          "Plumber: drains the water lines, adds antifreeze to traps, or sets the house up to stay heated",
+          "Propane or fuel supplier: deliveries and the furnace while you're away",
+          "Carpenter or handyman: doors, windows, weatherstrip, gaps where mice get in, deck, steps and railings, and small repairs",
+          "Roofer: anything on the roof that looked wrong last winter",
+          "Someone nearby with a key: checks the house after a big storm or a cold snap",
+        ],
+      },
+      {
+        h: "Winterizing with Rusty in Madison County, Montana",
+        paras: [
+          "Rusty works on cabins and second homes in Ennis, Cameron, McAllister, Jeffers, Virginia City, Nevada City, Alder, Laurin, Sheridan, Twin Bridges, Harrison, Pony, Norris and Big Sky. Most of his jobs are for second-home owners who can't be here, so you don't need to be there: agree how he gets in, and he'll send photos of what he found and what he fixed.",
+          "A fall visit can include a walk-through of the whole place with photos, doors and windows latched, sealed and weatherstripped, gaps closed where mice get in, the deck, steps and railings checked, small repairs fixed on the spot, and a list of anything that needs a plumber, roofer or propane supplier. He bills by the hour and takes calls and texts 8am to 7pm, 7 days a week.",
+        ],
+      },
       {
         h: "Water first",
         paras: [
@@ -86,17 +109,33 @@ export const guides: Guide[] = [
     ],
     faqs: [
       {
+        q: "Who can winterize my cabin in Madison County, Montana?",
+        a: "A licensed plumber drains the water lines, your propane or fuel supplier looks after the heat, and a carpenter or handyman closes up the doors, windows, gaps and deck. Rusty Wiseman in Ennis does the carpenter's part and a walk-through with photos, and tells you what to book with the other trades.",
+      },
+      {
+        q: "Can Rusty winterize the plumbing?",
+        a: "Draining water lines and adding antifreeze is plumbing, a licensed trade, so ask a plumber to set that up. Rusty will say plainly when something belongs to them.",
+      },
+      {
+        q: "Do I need to be there when my cabin is closed up?",
+        a: "No. Agree how Rusty gets in, and he'll send photos of what he found and what he fixed.",
+      },
+      {
         q: "Should I leave the heat on or drain the cabin?",
         a: "Both work if done properly. A heated house needs reliable fuel and someone to notice if the heat fails; a drained house needs every line emptied. Ask a plumber which suits your place.",
       },
       {
-        q: "Can Rusty winterize the plumbing?",
-        a: "Plumbing is a licensed trade. Ask Rusty when you text; he'll say plainly if it's a job for a plumber.",
+        q: "Which towns does Rusty cover for cabin winterizing?",
+        a: "Ennis and the towns of Madison County, Montana, including Cameron, McAllister, Virginia City, Alder, Sheridan, Twin Bridges, Harrison, Pony and Norris, plus Big Sky.",
+      },
+      {
+        q: "How do I book a fall visit?",
+        a: `Text Rusty the address, how he gets in and the date you're leaving, at ${site.phone.display}.`,
       },
     ],
     related: [
-      ["/rentals-second-homes/second-home-maintenance", "Second-home maintenance"],
       ["/rentals-second-homes/cabin-open-close", "Cabin opening & winterizing"],
+      ["/rentals-second-homes/second-home-maintenance", "Second-home maintenance"],
       ["/repairs/doors", "Door repair"],
     ],
   },

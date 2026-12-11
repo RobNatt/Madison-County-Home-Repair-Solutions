@@ -83,6 +83,29 @@ export function SubPageView({ page }: { page: SubPage }) {
         </div>
       </section>
 
+      {page.extra && (
+        <section className="border-t border-line py-[72px] lg:py-24">
+          <div className="mx-auto max-w-[1180px] px-4 sm:px-6">
+            <h2 className="text-h2 max-w-[30ch]">{page.extra.title}</h2>
+            <div className="mt-6 max-w-[65ch] space-y-4 text-graphite">
+              {page.extra.paras?.map((p) => (
+                <p key={p.slice(0, 40)}>{p}</p>
+              ))}
+            </div>
+            {page.extra.steps && (
+              <ol className="mt-6 max-w-[65ch] space-y-4">
+                {page.extra.steps.map((s, i) => (
+                  <li key={s.slice(0, 40)} className="grid grid-cols-[2.5rem_minmax(0,1fr)] gap-3">
+                    <span className="font-display text-2xl font-extrabold text-gold-deep">{i + 1}</span>
+                    <span className="text-graphite">{s}</span>
+                  </li>
+                ))}
+              </ol>
+            )}
+          </div>
+        </section>
+      )}
+
       <section className="border-y border-line bg-card py-[72px] lg:py-28">
         <div className="mx-auto max-w-[1180px] px-4 sm:px-6">
           <SectionHeader eyebrow="Around the valley" title={page.localTitle} />

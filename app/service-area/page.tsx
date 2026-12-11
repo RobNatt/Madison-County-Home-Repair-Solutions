@@ -34,9 +34,9 @@ export default function ServiceAreaPage() {
 
   return (
     <>
-      <PageHero eyebrow="Service area · Madison County, MT" title="Where Rusty works.">
+      <PageHero eyebrow="Service area · Madison County, Montana" title="Where Rusty works in Madison County, Montana.">
         <p>
-          Based in Ennis and working across Madison County and over to Big Sky. For new work he also drives to{" "}
+          Based in Ennis and working across Madison County, Montana (the one in southwest Montana, home to the Madison Valley, Virginia City and the Ruby Valley) and over to Big Sky. For new work he also drives to{" "}
           {site.driveTo.join(" and ")}. If your town isn&apos;t listed, text anyway.
         </p>
       </PageHero>

@@ -9,16 +9,16 @@ import { photos } from "@/lib/photos";
 import { site, fitTitle } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: fitTitle("About Rusty Wiseman"),
+  title: fitTitle("About Rusty Wiseman, Carpenter in Ennis, Montana"),
   description:
-    "Rusty Wiseman runs Madison County Home Repair Solutions in Ennis, Montana: a licensed and insured handyman and natural carpenter working the Madison Valley.",
+    "Rusty Wiseman, a carpenter for 40+ years, built custom homes at the Yellowstone Club. Now he runs a handyman business in Ennis, Madison County, Montana.",
   alternates: { canonical: "/about" },
 };
 
 const basics: [string, ReactNode][] = [
   ["Licensed & insured", site.license.value ?? "Yes, in Montana"],
   ["Based in", "Ennis, Montana"],
-  ["Works", "Madison County, Big Sky, West Yellowstone and Bozeman"],
+  ["Works", "Madison County, Montana, plus Big Sky, West Yellowstone and Bozeman"],
   ["Hours", `Calls and texts ${site.hours}`],
   ["Billing", "Hourly. Ask Rusty for his rate."],
   ["Easiest way to reach him", "Text, with a photo of the job"],

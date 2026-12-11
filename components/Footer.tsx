@@ -16,7 +16,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-[1180px] gap-10 px-4 py-14 sm:px-6 md:grid-cols-[minmax(0,5fr)_minmax(0,4fr)_minmax(0,3fr)]">
         <div>
           <p className="font-display text-xl font-extrabold text-paper">{site.name}</p>
-          <p className="mt-1">Home repair, remodels and carpentry. Based in Ennis, Montana.</p>
+          <p className="mt-1">Home repair, remodels and carpentry across Madison County, Montana. Based in Ennis.</p>
           <a href={telHref} data-event="click_to_call" className="text-phone mt-4 inline-block whitespace-nowrap py-3 text-gold">
             <span className={site.phone.placeholder ? "placeholder-mark" : ""}>{site.phone.display}</span>
           </a>
@@ -39,7 +39,7 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="text-label text-gold-light">Towns served</p>
+          <p className="text-label text-gold-light">Towns served in Madison County, Montana</p>
           <p className={`mt-3 text-base leading-relaxed ${site.towns.placeholder ? "placeholder-mark" : ""}`}>
             {site.towns.value.join(" · ")}
           </p>

@@ -39,6 +39,8 @@ export type SubPage = {
   confirm: boolean;
   localTitle: string;
   local: string[];
+  /** Optional short section answering what searchers for this page want (added Dec 11 from Search Console). */
+  extra?: { title: string; paras?: string[]; steps?: string[] };
   faqs: Faq[];
   photo: PhotoSlotData;
   /** Other pages to link to: [href, label]. */
@@ -252,13 +254,13 @@ export const subPages: SubPage[] = [
     slug: "interior-painting",
     name: "Interior painting",
     card: "Touch-ups to whole rooms, with the patching done first.",
-    metaTitle: "Interior Painting in Ennis, MT",
+    metaTitle: "Interior Painting in Ennis & Madison County, MT",
     metaDescription:
-      "Interior painting in Ennis and the Madison Valley: touch-ups, whole rooms, trim and the patching that comes first. Text Rusty a photo of the room.",
-    eyebrow: "Interior painting · Ennis, MT",
-    h1: "Interior painting, patching included.",
+      "Interior painting in Ennis and Madison County, Montana: walls, ceilings, trim and cabinets, with drywall patching done first by carpenter Rusty Wiseman.",
+    eyebrow: "Interior painting · Ennis, Madison County, Montana",
+    h1: "Interior painting in Ennis, with the patching done first.",
     intro:
-      "A good paint job is mostly the work before the paint: filling the nail holes, fixing the cracks, sanding the old drips. Rusty does both, from a single wall to a whole house.",
+      "Rusty Wiseman paints rooms in homes, cabins and rentals in Ennis and across Madison County, Montana, from a single wall to a whole house. A good paint job is mostly the work before the paint: filling nail holes, fixing cracks and patching drywall so it disappears. Rusty does that part himself.",
     listTitle: "Painting jobs Rusty takes on",
     listIntro: "Small or large.",
     items: [
@@ -275,20 +277,46 @@ export const subPages: SubPage[] = [
       "Indoor painting works year-round, which makes it a good winter job when outside work stops. Cold, closed-up cabins need heat for a while before paint goes on, so plan for that if the place has been empty.",
       "For rentals, a quick repaint of the high-traffic walls between seasons keeps the place looking cared for in guest photos.",
     ],
+    extra: {
+      title: "How a painting job with Rusty goes",
+      paras: [
+        "Rusty has been a carpenter for more than 40 years and has lived in the Madison Valley for 35. In his words: \"A hole in drywall? I know how to fix that and make it look like it wasn't there.\" That's the part of a paint job most painters rush.",
+      ],
+      steps: [
+        "Text a photo of each room, say whether ceilings, trim and doors are included, and give your town.",
+        "Pick your colors, or send the paint codes or a photo of the old can label if you want a match.",
+        "Rusty patches holes, cracks and water stains, then sands and primes the repairs.",
+        "Walls, ceilings, trim, doors or cabinets get painted, whichever you asked for.",
+        "If you're out of town, he sends photos of the finished rooms.",
+      ],
+    },
     faqs: [
+      {
+        q: "How is interior painting billed?",
+        a: "By the hour, like the rest of Rusty's work. Ask for his hourly rate when you text, and send photos of each room so he can tell you how long he expects it to take.",
+      },
+      {
+        q: "Which towns do you paint in?",
+        a: "Ennis and towns across Madison County, Montana, including Cameron, Virginia City, Sheridan, Twin Bridges, Harrison and Norris, plus Big Sky.",
+      },
+      {
+        q: "Do you paint trim, doors and cabinets too?",
+        a: "Yes. Trim, doors and cabinets are part of the painting work, along with walls and ceilings.",
+      },
       {
         q: "Do I need to pick the colors?",
         a: "Yes, or bring the paint codes from the last job. Rusty can match an existing color if you have the can or the code.",
       },
       {
         q: "Can you paint while the house is empty?",
-        a: "Ask Rusty. For second homes, sort out access and heat ahead of time.",
+        a: "Ask Rusty. For second homes, sort out access and heat ahead of time. He sends photos of the finished work so you can see it from wherever you are.",
       },
     ],
     photo: photo("Slot 16", "Interior painting page: finished room", "A room Rusty painted, with trim, in daylight. Landscape.", "interior-painting-1.jpg"),
     related: [
       ["/repairs/drywall", "Drywall repair"],
-      ["/rentals-second-homes/vacation-rentals", "Repairs between rental guests"],
+      ["/repairs/exterior-painting-staining", "Exterior painting & staining"],
+      ["/rentals-second-homes/vacation-rentals", "Vacation rental maintenance"],
       ["/repairs", "Home repairs"],
     ],
     ctaTitle: "Rooms that need fresh paint?",
@@ -386,7 +414,7 @@ export const subPages: SubPage[] = [
     photo: photo("Slot 25", "Second homes page: a valley cabin job", "A cabin or second home Rusty works on, outside, with the valley behind. Landscape.", "second-home-1.jpg"),
     related: [
       ["/rentals-second-homes/vacation-rentals", "Repairs between rental guests"],
-      ["/guides/winterize-montana-cabin", "Guide: winterizing a Montana cabin"],
+      ["/guides/winterize-montana-cabin", "Who can winterize my cabin in Madison County?"],
       ["/guides/hiring-from-out-of-state", "Guide: hiring help from out of state"],
     ],
     ctaTitle: "Own a place here but live somewhere else?",
@@ -397,13 +425,13 @@ export const subPages: SubPage[] = [
     slug: "vacation-rentals",
     name: "Repairs between rental guests",
     card: "Fixes between guests and the pre-season punch list.",
-    metaTitle: "Vacation Rental Repairs in Ennis, MT",
+    metaTitle: "Vacation Rental Maintenance & Repairs in Ennis, MT",
     metaDescription:
-      "Repairs for vacation rentals around Ennis and the Madison Valley: fixes between guests, turnover punch lists and pre-season work, with photos when it's done.",
-    eyebrow: "Vacation rentals · Ennis, MT",
-    h1: "Repairs between guests, so the next booking goes ahead.",
+      "Vacation rental maintenance in Ennis and Madison County, Montana: repairs between guests, turnover punch lists and pre-season work, with photos when done.",
+    eyebrow: "Vacation rental maintenance · Ennis, Montana",
+    h1: "Vacation rental maintenance and repairs in Ennis, between guests.",
     intro:
-      "A broken door, a hole in the wall, a loose railing, and the next guests arrive Friday. Text Rusty the address, what happened and when the next check-in is.",
+      "Rusty Wiseman handles the repair and carpentry side of vacation rental maintenance in Ennis and across Madison County, Montana: fixes between guests, the pre-season punch list, and photos for the owner or manager when it's done. A broken door, a hole in the wall, a loose railing, and the next guests arrive Friday? Text Rusty the address, what happened and when the next check-in is.",
     listTitle: "Rental work Rusty takes on",
     listIntro: "Urgent fixes and the list you've been saving for the off-season.",
     items: [
@@ -429,11 +457,19 @@ export const subPages: SubPage[] = [
         q: "Do you send photos when it's done?",
         a: "Yes, so owners and managers can see the work without driving out.",
       },
+      {
+        q: "Do you do regular maintenance visits for rentals?",
+        a: "Ask Rusty whether regular visits fit his schedule. Repairs, punch lists and pre-season work are the main jobs.",
+      },
+      {
+        q: "Can you take jobs from my property manager?",
+        a: "Yes. Managers can text Rusty the repair list for each rental directly. Tell him who to coordinate with and who gets the invoice.",
+      },
     ],
     photo: photo("Slot 26", "Vacation rentals page: a turnover fix", "A repair at a rental, like a door, railing or wall, after it's done. Landscape.", "rental-repair-1.jpg"),
     related: [
       ["/rentals-second-homes/second-home-maintenance", "Second-home maintenance"],
-      ["/repairs/drywall", "Drywall repair"],
+      ["/rentals-second-homes/property-managers", "For property managers"],
       ["/repairs/interior-painting", "Interior painting"],
     ],
     ctaTitle: "Rental needs a fix before the next guests?",
@@ -445,13 +481,13 @@ export const subPages: SubPage[] = [
     slug: "basements-rooms",
     name: "Basements & room conversions",
     card: "Turn a basement, spare room or mudroom into something you use.",
-    metaTitle: "Basement Finishing & Room Conversions in Ennis, MT",
+    metaTitle: "Basement Finishing Services in Ennis, MT",
     metaDescription:
-      "Basement finishing and room conversions in Ennis, MT: framing, drywall, trim, doors and floors to turn unused space into a room you use. Text Rusty photos.",
-    eyebrow: "Basements & room conversions · Ennis, MT",
-    h1: "Rooms that should be something else.",
+      "Basement finishing in Ennis and Madison County, Montana: framing, drywall, doors, trim, floors and paint to turn a basement into a room you use.",
+    eyebrow: "Basement finishing · Ennis, Madison County, Montana",
+    h1: "Basement finishing and room conversions in Ennis.",
     intro:
-      "The basement that's just storage, the spare room nobody sleeps in, the back entry that collects every boot in the house. Send Rusty photos of the space and what you'd use it for.",
+      "Rusty Wiseman finishes basements and converts spare rooms in Ennis and across Madison County, Montana: framing, drywall, doors, trim, floors and paint. The basement that's just storage, the spare room nobody sleeps in, the back entry that collects every boot in the house. Send Rusty photos of the space and what you'd use it for.",
     listTitle: "What a room conversion can include",
     listIntro: "The carpentry and finish work that turns a space into a room.",
     items: [
@@ -468,6 +504,18 @@ export const subPages: SubPage[] = [
       "Basements in the valley can stay cool and damp, and some take water in a big spring melt. Finishing over a damp wall traps the problem, so moisture gets checked before any framing goes up.",
       "A converted room may need its own electrical or heating work from a licensed trade. Rusty will say up front which parts are his and which need someone else.",
     ],
+    extra: {
+      title: "How a basement gets finished",
+      paras: ["The usual order of work, so you know what to expect and who does each part."],
+      steps: [
+        "Check for damp walls or signs of water before anything is built.",
+        "Frame the walls, closets and any soffits.",
+        "Licensed electrical, plumbing or heating work, by those trades, while the walls are open.",
+        "Hang, tape and finish the drywall.",
+        "Hang doors and fit trim and baseboard.",
+        "Put down a floor that suits a basement, then paint.",
+      ],
+    },
     faqs: [
       {
         q: "Can a basement be finished in stages?",
@@ -947,7 +995,7 @@ export const subPages: SubPage[] = [
     localTitle: "Who does what",
     local: [
       "Draining water lines and adding antifreeze is plumbing, and the propane and furnace belong to your fuel supplier. Rusty handles the carpentry and the walk-through, and tells you plainly what to book with the other trades.",
-      "Our winterizing checklist covers the whole job, including the parts that belong to other trades.",
+      "Our guide, \"Who can winterize my cabin in Madison County, Montana?\", covers the whole job, including the parts that belong to other trades.",
     ],
     faqs: [
       {
@@ -961,7 +1009,7 @@ export const subPages: SubPage[] = [
     ],
     photo: photo("Slot 27", "Cabin page: a closed-up cabin", "A cabin Rusty looks after, in fall or with snow. Landscape.", "cabin-season-1.jpg"),
     related: [
-      ["/guides/winterize-montana-cabin", "Winterizing a Montana cabin: checklist"],
+      ["/guides/winterize-montana-cabin", "Who can winterize my cabin in Madison County, Montana?"],
       ["/rentals-second-homes/second-home-maintenance", "Second-home maintenance"],
       ["/rentals-second-homes/log-homes", "Log home & cabin repair"],
     ],
@@ -973,13 +1021,13 @@ export const subPages: SubPage[] = [
     slug: "log-homes",
     name: "Log home & cabin repair",
     card: "Chinking, staining and the carpentry that keeps log homes tight.",
-    metaTitle: "Log Home Repair, Chinking & Staining in Ennis, MT",
+    metaTitle: "Log Home Repair, Chinking & Staining in Montana",
     metaDescription:
-      "Log home and cabin repair in Ennis and the Madison Valley: chinking, staining, sealing gaps, doors and windows that stick as logs settle. Text Rusty photos.",
-    eyebrow: "Log home & cabin repair · Ennis, MT",
-    h1: "Log homes need a different kind of care.",
+      "Log home repair and restoration in Ennis and Madison County, Montana: chinking, log staining, sealing checks, and doors that stick as logs settle.",
+    eyebrow: "Log home repair · Ennis, Madison County, Montana",
+    h1: "Log home repair, chinking and staining in Montana's Madison Valley.",
     intro:
-      "Logs dry, shrink and settle for years, and the sun works on them every day. Text Rusty photos of the walls, the chinking and any doors or windows that have started to bind.",
+      "Rusty Wiseman repairs and restores log homes and cabins in Ennis and across Madison County, Montana: chinking, staining, sealing and the carpentry that keeps the doors and windows working. Logs dry, shrink and settle for years, and the sun works on them every day. Text Rusty photos of the walls, the chinking and any door or window that has started to bind.",
     listTitle: "What log home work can include",
     listIntro: "Keeping the logs sealed and the openings working.",
     items: [
@@ -996,7 +1044,29 @@ export const subPages: SubPage[] = [
       "Strong sun at altitude breaks down stain on the south and west walls first, and bare logs then take on water. Restaining before the wood goes gray is cheaper than repairing it after.",
       "As logs settle, the frames around doors and windows can bind. That's carpentry Rusty handles, so the openings work again without fighting the logs.",
     ],
+    extra: {
+      title: "What log home restoration usually involves",
+      paras: [
+        "Restoring a log home is mostly about keeping water out of the wood. The order matters, because new stain or chinking over dirty, gray or wet logs doesn't last.",
+      ],
+      steps: [
+        "Walk the outside and note the walls that are gray, peeling or soft, usually the south and west sides first.",
+        "Clean the logs so the new finish has bare, sound wood to bond to.",
+        "Seal the checks (cracks along the logs) that face up and can hold water.",
+        "Redo the chinking or caulk between logs where it has pulled away or cracked.",
+        "Stain the logs, starting with the walls that take the most sun.",
+        "Fix the doors, windows, trim and sill boards that the settling or the weather got to.",
+      ],
+    },
     faqs: [
+      {
+        q: "Do you do log home chinking?",
+        a: "Yes. Chinking and caulking between logs is part of Rusty's log home work, along with staining and sealing checks. Send a close-up of the gaps and a photo of the whole wall.",
+      },
+      {
+        q: "Where do you work on log homes?",
+        a: "Rusty is based in Ennis and works on log homes and cabins across Madison County, Montana, and in Big Sky. For new work he also drives to West Yellowstone and Bozeman.",
+      },
       {
         q: "How often should a log home be restained?",
         a: "It varies with the stain, the exposure and the weather. The sunny walls usually need it first. Rusty can look and tell you which walls are due.",

@@ -3,16 +3,16 @@
  * paint, drywall repairs, flooring, tile). The one-line descriptions are deliberately
  * plain and make no promises; Rusty should read them and strike anything he doesn't do.
  */
-export type Service = { name: string; line: string; page: "repairs" | "remodels-carpentry" };
+export type Service = { name: string; line: string; page: "repairs" | "remodels-carpentry"; /** Specific page, if one exists. */ href?: string };
 
 export const services: Service[] = [
   { name: "Remodels", line: "Kitchens, baths and rooms that need more than a patch.", page: "remodels-carpentry" },
   { name: "Carpentry", line: "Framing, trim, stairs, doors and the odd piece that has to be built to fit.", page: "remodels-carpentry" },
-  { name: "Cabinetry", line: "Cabinets hung, repaired, adjusted or built.", page: "remodels-carpentry" },
-  { name: "Paint", line: "Interior and exterior, touch-ups to whole rooms.", page: "repairs" },
-  { name: "Drywall repairs", line: "Holes, cracks, water spots and bad old patches.", page: "repairs" },
-  { name: "Flooring", line: "Repairs, replacements and new floors.", page: "repairs" },
-  { name: "Tile", line: "Cracked tile, failing grout and new tile work.", page: "repairs" },
+  { name: "Cabinetry", line: "Cabinets hung, repaired, adjusted or built.", page: "remodels-carpentry", href: "/remodels-carpentry/cabinets" },
+  { name: "Paint", line: "Interior and exterior, touch-ups to whole rooms.", page: "repairs", href: "/repairs/interior-painting" },
+  { name: "Drywall repairs", line: "Holes, cracks, water spots and bad old patches.", page: "repairs", href: "/repairs/drywall" },
+  { name: "Flooring", line: "Repairs, replacements and new floors.", page: "repairs", href: "/repairs/flooring" },
+  { name: "Tile", line: "Cracked tile, failing grout and new tile work.", page: "repairs", href: "/repairs/tile" },
 ];
 
 /** Repairs page: the small jobs people put off. Confirmed Dec 3. */
